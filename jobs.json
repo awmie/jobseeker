@@ -1,31 +1,31 @@
 {
   "jobs": [
     {
+      "title": "Anthropic Data Center Controls Engineer",
+      "company": "ANTHROPIC",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-controls-engineer",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Keeper Security Human Resources Business Partner",
+      "company": "KEEPER",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-human-resources-business-partner",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Bybit Fiat Payment Operations Specialist Brazil",
+      "company": "BYBIT",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-fiat-payment-operations-specialist-brazil",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Native Camp Online English Teacher 37",
       "company": "NATIVE",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Clickup Strategic Finance Manager",
-      "company": "CLICKUP",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/clickup-strategic-finance-manager",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Bybit Eu Chief Product Officer Eu",
-      "company": "BYBIT EU",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/bybit-eu-chief-product-officer-eu",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Talkspace Senior Software Engineer",
-      "company": "TALKSPACE",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,18 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-11-27T23:40:34+00:00"
     },
     {
       "title": "Senior Data Engineer",
@@ -307,21 +319,9 @@
       ],
       "salary": "",
       "posted": "2026-11-27T02:41:10+00:00"
-    },
-    {
-      "title": "Manager, DC Commercial Diligence",
-      "company": "Vultr",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-dc-commercial-diligence-vultr-1138210",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T02:20:37+00:00"
     }
   ],
-  "last_updated": "2026-11-28T18:18:05.305918",
+  "last_updated": "2026-11-28T23:45:54.346366",
   "total": 30,
-  "new": 3
+  "new": 4
 }

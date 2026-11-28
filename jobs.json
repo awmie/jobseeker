@@ -1,10 +1,17 @@
 {
   "jobs": [
     {
-      "title": "Truelogic Software Senior Full Stack Engineer React Node Backend Focused Real Estate Dominican Republic Remote",
-      "company": "TRUELOGIC",
+      "title": "Native Camp Online English Teacher 37",
+      "company": "NATIVE",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/truelogic-software-senior-full-stack-engineer-react-node-backend-focused-real-estate-dominican-republic-remote",
+      "url": "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Clickup Strategic Finance Manager",
+      "company": "CLICKUP",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/clickup-strategic-finance-manager",
       "source": "WeWorkRemotely"
     },
     {
@@ -43,13 +50,6 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Nogigiddy Remote Data Entry Clerk 7",
-      "company": "NOGIGIDDY",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Contra Senior 3D Designer",
       "company": "CONTRA",
       "location": "Remote",
@@ -69,6 +69,28 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Senior Data Engineer",
+      "company": "Lemon.io",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+      "source": "RemoteOK",
+      "tags": [
+        "engineer",
+        "dev",
+        "full time",
+        "python",
+        "git",
+        "architecture",
+        "sql",
+        "mongo",
+        "remote",
+        "remote work",
+        "apache"
+      ],
+      "salary": "",
+      "posted": "2026-11-27T13:32:52+00:00"
     },
     {
       "title": "Demo Specialist I",
@@ -297,21 +319,9 @@
       ],
       "salary": "",
       "posted": "2026-11-27T02:20:37+00:00"
-    },
-    {
-      "title": "Senior Forward Deployed Engineer (United States)",
-      "company": "Coder Technologies Inc.",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T02:00:43+00:00"
     }
   ],
-  "last_updated": "2026-11-28T10:20:03.774182",
+  "last_updated": "2026-11-28T18:18:05.305918",
   "total": 30,
-  "new": 22
+  "new": 3
 }

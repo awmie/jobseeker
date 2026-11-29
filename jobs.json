@@ -1,31 +1,31 @@
 {
   "jobs": [
     {
+      "title": "John Snow Labs Healthcare Data Scientist Remote International",
+      "company": "JOHN",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Xplor Financial Accountant 12 Month Ftc",
+      "company": "XPLOR",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/xplor-financial-accountant-12-month-ftc",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Okx Senior Ai Creative Innovator Paid Ads",
+      "company": "OKX",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Storetasker Senior Shopify Developer Remote Flexible 3",
       "company": "STORETASKER",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Anthropic Data Center Controls Engineer",
-      "company": "ANTHROPIC",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-controls-engineer",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Keeper Security Human Resources Business Partner",
-      "company": "KEEPER",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-human-resources-business-partner",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Bybit Fiat Payment Operations Specialist Brazil",
-      "company": "BYBIT",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/bybit-fiat-payment-operations-specialist-brazil",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,166 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Appointment Setter",
+      "company": "Convertros",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257",
+      "source": "RemoteOK",
+      "tags": [
+        "education",
+        "marketing",
+        "sales",
+        "full time",
+        "non tech"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T08:00:06+00:00"
+    },
+    {
+      "title": "Senior Account Manager \u00e2\u0080\u0093 Environmental Analytical Services",
+      "company": "SGS",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-environmental-analytical-services-sgs-1138256",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T07:40:37+00:00"
+    },
+    {
+      "title": "Clinical Account Executive, Oncology - Charlotte, NC",
+      "company": "AbbVie",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T07:20:37+00:00"
+    },
+    {
+      "title": "Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska)",
+      "company": "AbbVie",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-virology-hcv-greater-seattle-tacoma-wa-alaska-abbvie-1138254",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T07:00:45+00:00"
+    },
+    {
+      "title": "Account Manager",
+      "company": "Veremark",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T06:40:39+00:00"
+    },
+    {
+      "title": "Clinical Sales Representative",
+      "company": "Intuitive",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-clinical-sales-representative-intuitive-1138252",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T06:20:37+00:00"
+    },
+    {
+      "title": "Endoluminal Sales Representative",
+      "company": "Intuitive",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T06:00:45+00:00"
+    },
+    {
+      "title": "Clinical Account Executive, Oncology - New Jersey",
+      "company": "AbbVie",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-new-jersey-abbvie-1138250",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T05:40:37+00:00"
+    },
+    {
+      "title": "Principal AI translation architect 200 languages Rust",
+      "company": "Travoom",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T05:20:44+00:00"
+    },
+    {
+      "title": "Virtual Sales Representative - Dermatology - Remote",
+      "company": "EVERSANA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-virtual-sales-representative-dermatology-remote-eversana-1138248",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T05:00:46+00:00"
+    },
+    {
+      "title": "Pricing & Monetization Strategist / Manager",
+      "company": "The Nielsen Company",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-pricing-monetization-strategist-manager-the-nielsen-company-1138247",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T04:40:52+00:00"
+    },
+    {
+      "title": "Commercial Business Development Manager - Syringes",
+      "company": "Gerresheimer",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T04:20:40+00:00"
+    },
+    {
+      "title": "Senior Research Director, Customer Success",
+      "company": "NielsenIQ",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-11-28T04:00:45+00:00"
     },
     {
       "title": "Senior Solution Engineer",
@@ -153,175 +313,9 @@
       ],
       "salary": "",
       "posted": "2026-11-28T01:40:41+00:00"
-    },
-    {
-      "title": "Senior Data Engineer - Real Estate",
-      "company": "Truelogic Software",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T01:20:38+00:00"
-    },
-    {
-      "title": "Senior Data Engineer - Real Estate - Brazil",
-      "company": "Truelogic Software",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T01:00:48+00:00"
-    },
-    {
-      "title": "Lead Product Manager, Financial Institutions",
-      "company": "TRM Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T00:40:38+00:00"
-    },
-    {
-      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
-      "company": "Hopper",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T00:20:44+00:00"
-    },
-    {
-      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
-      "company": "TRM Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-11-28T00:00:44+00:00"
-    },
-    {
-      "title": "Data Scientist, Enterprise Analytics",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T23:40:34+00:00"
-    },
-    {
-      "title": "Senior Data Engineer",
-      "company": "Lemon.io",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
-      "source": "RemoteOK",
-      "tags": [
-        "engineer",
-        "dev",
-        "full time",
-        "python",
-        "git",
-        "architecture",
-        "sql",
-        "mongo",
-        "remote",
-        "remote work",
-        "apache"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T13:32:52+00:00"
-    },
-    {
-      "title": "Demo Specialist I",
-      "company": "HighLevel",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T10:00:31+00:00"
-    },
-    {
-      "title": "Account Manager II",
-      "company": "HighLevel",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T09:00:38+00:00"
-    },
-    {
-      "title": "Area Sales Representative",
-      "company": "Intuitive",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-area-sales-representative-intuitive-1138226",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T07:40:39+00:00"
-    },
-    {
-      "title": "Strategic Account Manager - Louisiana and Mississippi",
-      "company": "AbbVie",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-manager-louisiana-and-mississippi-abbvie-1138225",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T07:20:39+00:00"
-    },
-    {
-      "title": "Diagnostic Specialist - Appalachia",
-      "company": "EVERSANA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-diagnostic-specialist-appalachia-eversana-1138224",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T07:00:45+00:00"
-    },
-    {
-      "title": "Social Systems Lead Auditor - North UK",
-      "company": "SGS",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-social-systems-lead-auditor-north-uk-sgs-1138223",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-11-27T06:40:39+00:00"
     }
   ],
-  "last_updated": "2026-11-29T03:58:38.972857",
+  "last_updated": "2026-11-29T13:08:47.047977",
   "total": 30,
-  "new": 13
+  "new": 16
 }

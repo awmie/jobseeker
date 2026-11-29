@@ -1,24 +1,31 @@
 {
   "jobs": [
     {
-      "title": "John Snow Labs Healthcare Data Scientist Remote International",
-      "company": "JOHN",
+      "title": "Brighterhire Senior Accountant Accounting Cleanup Specialist",
+      "company": "BRIGHTERHIRE",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international",
+      "url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist",
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Xplor Financial Accountant 12 Month Ftc",
-      "company": "XPLOR",
+      "title": "Turner Townsend Risk Manager Aviation Construction",
+      "company": "TURNER",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/xplor-financial-accountant-12-month-ftc",
+      "url": "https://weworkremotely.com/remote-jobs/turner-townsend-risk-manager-aviation-construction",
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Okx Senior Ai Creative Innovator Paid Ads",
-      "company": "OKX",
+      "title": "Bybit P2P Regional Operations Africa",
+      "company": "BYBIT P2P",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-p2p-regional-operations-africa",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Toptal Enterprise Sales Development Representative",
+      "company": "TOPTAL",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative",
       "source": "WeWorkRemotely"
     },
     {
@@ -26,13 +33,6 @@
       "company": "STORETASKER",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Native Camp Online English Teacher 37",
-      "company": "NATIVE",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37",
       "source": "WeWorkRemotely"
     },
     {
@@ -315,7 +315,7 @@
       "posted": "2026-11-28T01:40:41+00:00"
     }
   ],
-  "last_updated": "2026-11-29T13:08:47.047977",
+  "last_updated": "2026-11-29T21:16:02.306626",
   "total": 30,
-  "new": 16
+  "new": 4
 }

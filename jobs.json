@@ -1,24 +1,31 @@
 {
   "jobs": [
     {
-      "title": "Maven Clinic Staff Software Engineer Product Security",
-      "company": "MAVEN",
+      "title": "Tailscale Senior Business Operations Strategy Manager",
+      "company": "TAILSCALE",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-business-operations-strategy-manager",
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Grafana Labs Netsuite Systems Manager Est United States Remote",
-      "company": "GRAFANA",
+      "title": "Dataannotation Tech Ft Pt Remote Ai Prompt Engineering Evaluation Will Train",
+      "company": "DATAANNOTATION",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-netsuite-systems-manager-est-united-states-remote",
+      "url": "https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train",
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Okx Vip Relationship Manager Emerging Markets",
-      "company": "OKX VIP",
+      "title": "Clover Health Senior Software Engineer R D",
+      "company": "CLOVER",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-emerging-markets",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Reddit Principal Software Engineer Infrastructure",
+      "company": "REDDIT",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure",
       "source": "WeWorkRemotely"
     },
     {
@@ -26,13 +33,6 @@
       "company": "FORWARD",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-video-editor-full-time-remote-1",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Toptal Enterprise Sales Development Representative",
-      "company": "TOPTAL",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,169 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Account Executive, Sales Specialist (Cloud) - DACH",
+      "company": "Rubrik Job Board",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-sales-specialist-cloud-dach-rubrik-job-board-1138389",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T14:00:35+00:00"
+    },
+    {
+      "title": "Market Specialist",
+      "company": "Quinto",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
+      "source": "RemoteOK",
+      "tags": [
+        "other",
+        "analyst",
+        "crypto",
+        "finance",
+        "remote",
+        "remote work",
+        "part time",
+        "education"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T10:49:40+00:00"
+    },
+    {
+      "title": "Senior Customer Success Manager",
+      "company": "Abnormal",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-abnormal-1138382",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T09:20:22+00:00"
+    },
+    {
+      "title": "Staff Data Scientist - Core Revenue Retention",
+      "company": "HighLevel",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T08:20:40+00:00"
+    },
+    {
+      "title": "Compliance Engineer",
+      "company": "TRM Labs",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-compliance-engineer-trm-labs-1138380",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T03:20:47+00:00"
+    },
+    {
+      "title": "Staff Product Engineer, Client Marketing - US (Remote)",
+      "company": "Luxury Presence",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T01:40:34+00:00"
+    },
+    {
+      "title": "Pipeline MSL, Immunology - French Speaking",
+      "company": "AbbVie",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-pipeline-msl-immunology-french-speaking-abbvie-1138378",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T01:20:42+00:00"
+    },
+    {
+      "title": "Public Sector Partnerships - Australia",
+      "company": "ElevenLabs",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-australia-elevenlabs-1138376",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T00:40:40+00:00"
+    },
+    {
+      "title": "Senior Customer Success Manager",
+      "company": "Ping Identity",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-ping-identity-1138375",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-01T00:20:32+00:00"
+    },
+    {
+      "title": "Software Engineer in Test",
+      "company": "Veeva Systems",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-11-30T22:40:40+00:00"
+    },
+    {
+      "title": "Underwriting Consultant",
+      "company": "Protective Life",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-underwriting-consultant-protective-life-1138372",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-11-30T22:00:32+00:00"
+    },
+    {
+      "title": "Senior Underwriting Consultant",
+      "company": "Protective Life",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-underwriting-consultant-protective-life-1138371",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-11-30T21:40:33+00:00"
+    },
+    {
+      "title": "Senior BI Specialist (Sigma Computing) - R01574344",
+      "company": "Brillio",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-bi-specialist-sigma-computing-r01574344-brillio-1138370",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-11-30T21:00:48+00:00"
     },
     {
       "title": "Senior Accountant (R14389)",
@@ -119,30 +282,6 @@
       "posted": "2026-11-30T17:20:42+00:00"
     },
     {
-      "title": "Japanese Multimedia Content Reviewer (Apps/Gaming)",
-      "company": "Welo Data",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-japanese-multimedia-content-reviewer-apps-gaming-welo-data-1138365",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T17:00:39+00:00"
-    },
-    {
-      "title": "Staff Accountant",
-      "company": "Voltus",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-accountant-voltus-1138364",
-      "source": "RemoteOK",
-      "tags": [
-        "finance"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T16:20:32+00:00"
-    },
-    {
       "title": "International Audio/Video Remote Mandarin/Cantonese Interpreter",
       "company": "LSAWeb",
       "location": "Remote",
@@ -153,18 +292,6 @@
       ],
       "salary": "",
       "posted": "2026-11-30T16:01:33+00:00"
-    },
-    {
-      "title": "Pipeline - Account Executive, Commercial, Northwest France (Lille)",
-      "company": "Everpure",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-pipeline-account-executive-commercial-northwest-france-lille-everpure-1138362",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T15:00:53+00:00"
     },
     {
       "title": "Mid-Market Account Manager (German Speaking)",
@@ -189,129 +316,9 @@
       ],
       "salary": "",
       "posted": "2026-11-30T04:40:38+00:00"
-    },
-    {
-      "title": "Vice President, Technology and Product (Remote)",
-      "company": "M3USA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-vice-president-technology-and-product-remote-m3usa-1138359",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T03:40:43+00:00"
-    },
-    {
-      "title": "Cyber Security Manager (Governance, Risk and Compliance)",
-      "company": "Fortune Brands",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-cyber-security-manager-governance-risk-and-compliance-fortune-brands-1138358",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T03:20:55+00:00"
-    },
-    {
-      "title": "Architectural Design Coordinator - EV Construction",
-      "company": "Turner & Townsend",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-architectural-design-coordinator-ev-construction-turner-townsend-1138357",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T03:00:55+00:00"
-    },
-    {
-      "title": "Regional Director of Clinical Operations (West Coast) - Remote",
-      "company": "M3USA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-regional-director-of-clinical-operations-west-coast-remote-m3usa-1138356",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T02:40:45+00:00"
-    },
-    {
-      "title": "Endoluminal Market Access Manager UK",
-      "company": "Intuitive",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-endoluminal-market-access-manager-uk-intuitive-1138355",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T02:20:42+00:00"
-    },
-    {
-      "title": "Principal AI Architect \u00e2\u0080\u0094 OleOle",
-      "company": "Travoom",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T01:40:44+00:00"
-    },
-    {
-      "title": "Senior Brand & Digital Consultant",
-      "company": "Cielo",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-brand-digital-consultant-cielo-1138352",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T01:20:45+00:00"
-    },
-    {
-      "title": "Senior Project Manager, Market Research (Remote)",
-      "company": "M3USA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-market-research-remote-m3usa-1138351",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-11-30T01:00:52+00:00"
-    },
-    {
-      "title": "Leadership Recruiter, R&D",
-      "company": "TRM Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-leadership-recruiter-rd-trm-labs-1138347",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-11-29T19:40:47+00:00"
-    },
-    {
-      "title": "Fieldglass/Beeline/VNDLY Technology Consultant",
-      "company": "Allegis Global Solutions",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-fieldglass-beeline-vndly-technology-consultant-allegis-global-solutions-1138343",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-11-29T03:40:44+00:00"
     }
   ],
-  "last_updated": "2026-12-01T19:58:58.450205",
+  "last_updated": "2026-12-02T16:00:17.326677",
   "total": 30,
-  "new": 17
+  "new": 16
 }

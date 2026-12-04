@@ -1,17 +1,24 @@
 {
   "jobs": [
     {
+      "title": "Lemon Io Senior Net Developer",
+      "company": "LEMON IO",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Docker Senior Security Engineer Detection And Response",
+      "company": "DOCKER",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/docker-senior-security-engineer-detection-and-response",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Hunatek Sr Proposal Manager",
       "company": "HUNATEK SR",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/hunatek-sr-proposal-manager",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Databricks Associate Forward Deployed Engineer Fde",
-      "company": "DATABRICKS",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde",
       "source": "WeWorkRemotely"
     },
     {
@@ -22,13 +29,6 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "A Team Senior Independent Ai Engineer Architect",
-      "company": "A",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Zoominfo Technologies Llc Web Designer Ai Native Mid Or Senior",
       "company": "ZOOMINFO",
       "location": "Remote",
@@ -36,17 +36,17 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Your Resource Group Llc Remote Inside Sales 1",
-      "company": "YOUR",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/your-resource-group-llc-remote-inside-sales-1",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Dataannotation Tech Ft Pt Remote Ai Prompt Engineering Evaluation Will Train",
       "company": "DATAANNOTATION",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Formidable Chief Growth Officer",
+      "company": "FORMIDABLE",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/formidable-chief-growth-officer",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,114 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Senior Civil/Structural Forensic Engineer",
+      "company": "J.S. Held LLC",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T15:40:04+00:00"
+    },
+    {
+      "title": "Technical Project Manager, Commercial Integrations",
+      "company": "QIMA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T15:20:06+00:00"
+    },
+    {
+      "title": "Underground Transmission Engineer - U.S. Remote",
+      "company": "AECOM",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T14:40:13+00:00"
+    },
+    {
+      "title": "Director, Sales - Retail Analytics/Retail Media",
+      "company": "NielsenIQ",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T12:40:25+00:00"
+    },
+    {
+      "title": "Applied Scientist",
+      "company": "ONE",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-applied-scientist-one-1138515",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T11:40:06+00:00"
+    },
+    {
+      "title": "Product Partnerships Manager",
+      "company": "ONE",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-partnerships-manager-one-1138514",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T11:20:06+00:00"
+    },
+    {
+      "title": "Commercial Account Executive - France",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-france-clickhouse-1138511",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T10:20:07+00:00"
+    },
+    {
+      "title": "Marketing Manager, Startup and Ecosystem",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-marketing-manager-startup-and-ecosystem-clickhouse-1138510",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T10:00:06+00:00"
+    },
+    {
+      "title": "Capture Manager, US Law Enforcement",
+      "company": "TRM Labs",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-capture-manager-us-law-enforcement-trm-labs-1138509",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-03T09:40:06+00:00"
     },
     {
       "title": "Head of Integrated Marketing",
@@ -205,117 +313,9 @@
       ],
       "salary": "",
       "posted": "2026-12-03T05:40:22+00:00"
-    },
-    {
-      "title": "SMB Account Executive | France | Remote",
-      "company": "Grafana Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-smb-account-executive-france-remote-grafana-labs-1138493",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T05:00:20+00:00"
-    },
-    {
-      "title": "Senior Commercial Account Executive, Acquisition | CA | Remote",
-      "company": "Grafana Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-commercial-account-executive-acquisition-ca-remote-grafana-labs-1138492",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T04:40:21+00:00"
-    },
-    {
-      "title": "Sales Development Representative, Middle East Market",
-      "company": "Abnormal",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T04:20:20+00:00"
-    },
-    {
-      "title": "Technical Senior Manager",
-      "company": "Coalfire",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-senior-manager-coalfire-1138489",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T03:40:24+00:00"
-    },
-    {
-      "title": "Director, Total Rewards & People",
-      "company": "Azul",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-total-rewards-people-azul-1138488",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T03:20:50+00:00"
-    },
-    {
-      "title": "Transformation and Change Management Consultant",
-      "company": "Crosslake Technologies",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-transformation-and-change-management-consultant-crosslake-technologies-1138487",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T03:00:31+00:00"
-    },
-    {
-      "title": "Planning Manager",
-      "company": "Spreetail",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-planning-manager-spreetail-1138486",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T02:40:23+00:00"
-    },
-    {
-      "title": "Director, Data Strategy",
-      "company": "Bounteous",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-data-strategy-bounteous-1138485",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T02:20:21+00:00"
-    },
-    {
-      "title": "Sr. Accountant",
-      "company": "Included Health",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-accountant-included-health-1138484",
-      "source": "RemoteOK",
-      "tags": [
-        "finance"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T02:00:29+00:00"
     }
   ],
-  "last_updated": "2026-12-04T09:34:50.535969",
+  "last_updated": "2026-12-04T18:19:29.206646",
   "total": 30,
-  "new": 23
+  "new": 11
 }

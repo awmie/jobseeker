@@ -1,24 +1,24 @@
 {
   "jobs": [
     {
+      "title": "Twilio Principal Engineer Cloud Security",
+      "company": "TWILIO",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-principal-engineer-cloud-security",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Zoominfo Technologies Llc Principal Software Engineer Applied Ai",
+      "company": "ZOOMINFO",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Fullscript Senior Accountant Q2C",
       "company": "FULLSCRIPT",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/fullscript-senior-accountant-q2c",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Ping Identity Senior Technical Account Manager",
-      "company": "PING",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-technical-account-manager",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Reddit Front End Software Engineer Consumer Engineering",
-      "company": "REDDIT",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
       "source": "WeWorkRemotely"
     },
     {
@@ -71,6 +71,222 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+      "company": "Docker",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T08:40:03+00:00"
+    },
+    {
+      "title": "Public Sector Account Executive",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-public-sector-account-executive-clickhouse-1138557",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T08:20:03+00:00"
+    },
+    {
+      "title": "Software Engineer, Developer Relations",
+      "company": "Vultr",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T08:00:06+00:00"
+    },
+    {
+      "title": "Enterprise Account Executive",
+      "company": "Socket",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-socket-1138555",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T07:40:08+00:00"
+    },
+    {
+      "title": "Commercial Account Executive",
+      "company": "Socket",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-socket-1138554",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T07:20:10+00:00"
+    },
+    {
+      "title": "Business Development Representative",
+      "company": "Oscilar",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T07:00:05+00:00"
+    },
+    {
+      "title": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
+      "company": "Hopper",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T06:40:05+00:00"
+    },
+    {
+      "title": "Cloud Alliances Director",
+      "company": "Docker",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-cloud-alliances-director-docker-1138551",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T06:20:04+00:00"
+    },
+    {
+      "title": "Strategic Account Executive - ANZ",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-anz-clickhouse-1138550",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T06:00:09+00:00"
+    },
+    {
+      "title": "Staff Engineer, Mobile",
+      "company": "Healthie",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T05:40:10+00:00"
+    },
+    {
+      "title": "Engineering Manager, Reddit Perspectives",
+      "company": "Reddit",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T05:20:09+00:00"
+    },
+    {
+      "title": "Senior Data Scientist, Platform",
+      "company": "Coinbase",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T05:00:10+00:00"
+    },
+    {
+      "title": "Sr DevOps Engineer",
+      "company": "BeyondTrust",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T04:40:11+00:00"
+    },
+    {
+      "title": "Member & Provider Care Specialist",
+      "company": "Oscar Health",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T04:20:10+00:00"
+    },
+    {
+      "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
+      "company": "Rubrik Job Board",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T04:00:11+00:00"
+    },
+    {
+      "title": "Senior Enterprise Account Executive II",
+      "company": "Salsify",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-ii-salsify-1138542",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T03:20:12+00:00"
+    },
+    {
+      "title": "Commercial Account Executive, Named - East",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-named-east-gitlab-1138538",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T02:00:10+00:00"
+    },
+    {
+      "title": "Sr. Manager, Strategic Program and Project Management",
+      "company": "Coalfire",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T01:20:03+00:00"
+    },
+    {
       "title": "Mango Live - English Language Coach - Contract (Part-time)",
       "company": "Mango Languages",
       "location": "Remote",
@@ -93,282 +309,9 @@
       ],
       "salary": "",
       "posted": "2026-12-04T00:40:04+00:00"
-    },
-    {
-      "title": "Senior Backend Engineer, Core Engagement",
-      "company": "Raya",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T00:20:03+00:00"
-    },
-    {
-      "title": "Infrastructure Engineer",
-      "company": "Maximum Technologies, Inc.",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
-      "source": "RemoteOK",
-      "tags": [
-        "redis",
-        "grafana",
-        "sys admin",
-        "infosec",
-        "python",
-        "customer support",
-        "dev",
-        "testing",
-        "marketing",
-        "exec",
-        "devops",
-        "finance",
-        "cloud",
-        "postgres",
-        "typescript",
-        "ops",
-        "golang",
-        "medical",
-        "engineer",
-        "linux",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T00:00:30+00:00"
-    },
-    {
-      "title": "Technical Consultant Business Central Mid Market",
-      "company": "Ramp",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
-      "source": "RemoteOK",
-      "tags": [
-        "consulting",
-        "design",
-        "saas",
-        "embedded",
-        "sys admin",
-        "technical",
-        "customer support",
-        "testing",
-        "travel",
-        "accounting",
-        "finance",
-        "microsoft",
-        "exec",
-        "ops",
-        "legal",
-        "medical",
-        "recruiter",
-        "engineer",
-        "full time",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T00:00:16+00:00"
-    },
-    {
-      "title": "Technical Consultant S 4HANA Enterprise",
-      "company": "Ramp",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-      "source": "RemoteOK",
-      "tags": [
-        "consulting",
-        "design",
-        "saas",
-        "embedded",
-        "sys admin",
-        "technical",
-        "customer support",
-        "testing",
-        "dev",
-        "travel",
-        "accounting",
-        "finance",
-        "exec",
-        "legal",
-        "medical",
-        "recruiter",
-        "engineer",
-        "full time",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T00:00:09+00:00"
-    },
-    {
-      "title": "Director, Outbound Operations & Growth Development",
-      "company": "Foodsmart",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-04T00:00:07+00:00"
-    },
-    {
-      "title": "Senior Civil/Structural Forensic Engineer",
-      "company": "J.S. Held LLC",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T15:40:04+00:00"
-    },
-    {
-      "title": "Technical Project Manager, Commercial Integrations",
-      "company": "QIMA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T15:20:06+00:00"
-    },
-    {
-      "title": "Underground Transmission Engineer - U.S. Remote",
-      "company": "AECOM",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T14:40:13+00:00"
-    },
-    {
-      "title": "Applied Scientist",
-      "company": "ONE",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-applied-scientist-one-1138515",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T11:40:06+00:00"
-    },
-    {
-      "title": "Product Partnerships Manager",
-      "company": "ONE",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-partnerships-manager-one-1138514",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T11:20:06+00:00"
-    },
-    {
-      "title": "Commercial Account Executive - France",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-france-clickhouse-1138511",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T10:20:07+00:00"
-    },
-    {
-      "title": "Marketing Manager, Startup and Ecosystem",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-marketing-manager-startup-and-ecosystem-clickhouse-1138510",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T10:00:06+00:00"
-    },
-    {
-      "title": "Capture Manager, US Law Enforcement",
-      "company": "TRM Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-capture-manager-us-law-enforcement-trm-labs-1138509",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T09:40:06+00:00"
-    },
-    {
-      "title": "Head of Integrated Marketing",
-      "company": "ONE",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-head-of-integrated-marketing-one-1138508",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T09:20:06+00:00"
-    },
-    {
-      "title": "Strategic Account Executive (Central)",
-      "company": "Oscilar",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-central-oscilar-1138506",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T09:00:08+00:00"
-    },
-    {
-      "title": "Partnerships Operations Associate",
-      "company": "TRM Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T08:40:06+00:00"
-    },
-    {
-      "title": "Engagement Manager - AMER",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-amer-clickhouse-1138503",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T08:00:08+00:00"
-    },
-    {
-      "title": "Strategic Compensation & Total Rewards Analyst",
-      "company": "Tailscale",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-strategic-compensation-total-rewards-analyst-tailscale-1138502",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T07:40:07+00:00"
     }
   ],
-  "last_updated": "2026-12-05T01:04:43.904847",
+  "last_updated": "2026-12-05T08:57:38.741407",
   "total": 30,
-  "new": 10
+  "new": 20
 }

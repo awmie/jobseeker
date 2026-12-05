@@ -1,6 +1,27 @@
 {
   "jobs": [
     {
+      "title": "Fullscript Senior Accountant Q2C",
+      "company": "FULLSCRIPT",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/fullscript-senior-accountant-q2c",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Ping Identity Senior Technical Account Manager",
+      "company": "PING",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-technical-account-manager",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Reddit Front End Software Engineer Consumer Engineering",
+      "company": "REDDIT",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Lemon Io Senior Net Developer",
       "company": "LEMON IO",
       "location": "Remote",
@@ -8,31 +29,10 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Docker Senior Security Engineer Detection And Response",
-      "company": "DOCKER",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/docker-senior-security-engineer-detection-and-response",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Hunatek Sr Proposal Manager",
-      "company": "HUNATEK SR",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/hunatek-sr-proposal-manager",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Turtles Customer Happiness Advocate Remote Canada",
       "company": "TURTLES",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/turtles-customer-happiness-advocate-remote-canada",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Zoominfo Technologies Llc Web Designer Ai Native Mid Or Senior",
-      "company": "ZOOMINFO",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
       "source": "WeWorkRemotely"
     },
     {
@@ -71,6 +71,147 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Mango Live - English Language Coach - Contract (Part-time)",
+      "company": "Mango Languages",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T01:00:08+00:00"
+    },
+    {
+      "title": "Master Class - Business Consultant - Life Sciences Consulting",
+      "company": "Veeva Systems",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T00:40:04+00:00"
+    },
+    {
+      "title": "Senior Backend Engineer, Core Engagement",
+      "company": "Raya",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T00:20:03+00:00"
+    },
+    {
+      "title": "Infrastructure Engineer",
+      "company": "Maximum Technologies, Inc.",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+      "source": "RemoteOK",
+      "tags": [
+        "redis",
+        "grafana",
+        "sys admin",
+        "infosec",
+        "python",
+        "customer support",
+        "dev",
+        "testing",
+        "marketing",
+        "exec",
+        "devops",
+        "finance",
+        "cloud",
+        "postgres",
+        "typescript",
+        "ops",
+        "golang",
+        "medical",
+        "engineer",
+        "linux",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T00:00:30+00:00"
+    },
+    {
+      "title": "Technical Consultant Business Central Mid Market",
+      "company": "Ramp",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+      "source": "RemoteOK",
+      "tags": [
+        "consulting",
+        "design",
+        "saas",
+        "embedded",
+        "sys admin",
+        "technical",
+        "customer support",
+        "testing",
+        "travel",
+        "accounting",
+        "finance",
+        "microsoft",
+        "exec",
+        "ops",
+        "legal",
+        "medical",
+        "recruiter",
+        "engineer",
+        "full time",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T00:00:16+00:00"
+    },
+    {
+      "title": "Technical Consultant S 4HANA Enterprise",
+      "company": "Ramp",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+      "source": "RemoteOK",
+      "tags": [
+        "consulting",
+        "design",
+        "saas",
+        "embedded",
+        "sys admin",
+        "technical",
+        "customer support",
+        "testing",
+        "dev",
+        "travel",
+        "accounting",
+        "finance",
+        "exec",
+        "legal",
+        "medical",
+        "recruiter",
+        "engineer",
+        "full time",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T00:00:09+00:00"
+    },
+    {
+      "title": "Director, Outbound Operations & Growth Development",
+      "company": "Foodsmart",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-04T00:00:07+00:00"
+    },
+    {
       "title": "Senior Civil/Structural Forensic Engineer",
       "company": "J.S. Held LLC",
       "location": "Remote",
@@ -105,18 +246,6 @@
       ],
       "salary": "",
       "posted": "2026-12-03T14:40:13+00:00"
-    },
-    {
-      "title": "Director, Sales - Retail Analytics/Retail Media",
-      "company": "NielsenIQ",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T12:40:25+00:00"
     },
     {
       "title": "Applied Scientist",
@@ -237,85 +366,9 @@
       ],
       "salary": "",
       "posted": "2026-12-03T07:40:07+00:00"
-    },
-    {
-      "title": "Senior Strategic Events Manager",
-      "company": "Abnormal",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-strategic-events-manager-abnormal-1138501",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T07:20:07+00:00"
-    },
-    {
-      "title": "Software Development Engineer 3",
-      "company": "Twilio",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T07:00:08+00:00"
-    },
-    {
-      "title": "Senior Mainframe Systems Programmer - Network",
-      "company": "Ensono",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-mainframe-systems-programmer-network-ensono-1138498",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T06:20:07+00:00"
-    },
-    {
-      "title": "AI Marketer",
-      "company": "Sermo",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing",
-        "ai",
-        "ads",
-        "automation engineering",
-        "Growth"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T06:18:51+00:00"
-    },
-    {
-      "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-      "company": "Grafana Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T06:00:21+00:00"
-    },
-    {
-      "title": "Staff Software Engineer",
-      "company": "Freenome",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-03T05:40:22+00:00"
     }
   ],
-  "last_updated": "2026-12-04T18:19:29.206646",
+  "last_updated": "2026-12-05T01:04:43.904847",
   "total": 30,
-  "new": 11
+  "new": 10
 }

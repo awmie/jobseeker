@@ -1,17 +1,24 @@
 {
   "jobs": [
     {
-      "title": "Vetsez Director Of Ai Automation Remote Opportunitiy",
-      "company": "VETSEZ",
+      "title": "Ping Identity Staff Software Engineer Machine Learning",
+      "company": "PING",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/vetsez-director-of-ai-automation-remote-opportunitiy",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning",
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Truelogic Software Senior Sdet Real Estate",
-      "company": "TRUELOGIC",
+      "title": "Stripe Marketing Operations Manager Amer Events",
+      "company": "STRIPE",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/truelogic-software-senior-sdet-real-estate",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-operations-manager-amer-events",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Sezzle Senior Payments Engineer Acquiring Payment Processing 1",
+      "company": "SEZZLE",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1",
       "source": "WeWorkRemotely"
     },
     {
@@ -19,13 +26,6 @@
       "company": "ZOOMINFO",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Pinterest Sr Software Engineer Epd Ads",
-      "company": "PINTEREST SR",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads",
       "source": "WeWorkRemotely"
     },
     {
@@ -311,7 +311,7 @@
       "posted": "2026-12-04T07:20:10+00:00"
     }
   ],
-  "last_updated": "2026-12-05T17:50:18.009753",
+  "last_updated": "2026-12-05T23:29:42.406595",
   "total": 30,
-  "new": 18
+  "new": 3
 }

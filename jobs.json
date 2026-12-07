@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Rocketams Brand Manager Social Commerce Remote Australia",
+      "company": "ROCKETAMS",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/rocketams-brand-manager-social-commerce-remote-australia",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Txp Senior Qa Automation Engineer Playwright",
       "company": "TXP",
       "location": "Remote",
@@ -12,13 +19,6 @@
       "company": "UPSTART",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Mercury Senior Recruiter Compliance",
-      "company": "MERCURY",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-recruiter-compliance",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,131 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "company": "Grafana Labs",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T02:40:04+00:00"
+    },
+    {
+      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+      "company": "Grafana Labs",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T02:20:05+00:00"
+    },
+    {
+      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+      "company": "Grafana Labs",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T02:00:06+00:00"
+    },
+    {
+      "title": "Mainframe Systems Programmer - IMS Physical",
+      "company": "Ensono",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T01:40:11+00:00"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Coinbase",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-coinbase-1138635",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T01:20:04+00:00"
+    },
+    {
+      "title": "Senior z/OS Systems Programmer",
+      "company": "Ensono",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-z-os-systems-programmer-ensono-1138634",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T01:00:12+00:00"
+    },
+    {
+      "title": "Senior Staff Technical Program Manager, Observability",
+      "company": "Cribl",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T00:40:05+00:00"
+    },
+    {
+      "title": "Staff Software Engineer, Developer Success",
+      "company": "Twilio",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T00:20:04+00:00"
+    },
+    {
+      "title": "Developer Relations",
+      "company": "Clera",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631",
+      "source": "RemoteOK",
+      "tags": [
+        "dev",
+        "technical",
+        "education",
+        "cloud",
+        "content writing",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T00:00:07+00:00"
+    },
+    {
+      "title": "Senior Manager, Growth Marketing Strategy & Analytics",
+      "company": "Reddit",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T00:00:05+00:00"
     },
     {
       "title": "QA Lead, AI Quality Engineering",
@@ -189,129 +314,9 @@
       ],
       "salary": "",
       "posted": "2026-12-05T12:40:07+00:00"
-    },
-    {
-      "title": "Senior Back-End Java Engineer (CX domain)",
-      "company": "Miratech",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T12:20:04+00:00"
-    },
-    {
-      "title": "Site Reliability Engineer (AWS & GCP)",
-      "company": "Miratech",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T12:00:04+00:00"
-    },
-    {
-      "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
-      "company": "Nagarro",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T11:20:04+00:00"
-    },
-    {
-      "title": "Managed Enterprise Account Executive - US (Remote)",
-      "company": "AireSpring",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T09:40:03+00:00"
-    },
-    {
-      "title": "Account Executive, Enterprise and Direct Sales Development - US (Remote)",
-      "company": "AireSpring",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T09:20:05+00:00"
-    },
-    {
-      "title": "Manager, Solution Engineering (Acquisition)",
-      "company": "Snowflake",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T08:20:03+00:00"
-    },
-    {
-      "title": "Head of Solutions Architecture - APJ",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T07:40:03+00:00"
-    },
-    {
-      "title": "Recruiter - India",
-      "company": "Oscilar",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T07:00:06+00:00"
-    },
-    {
-      "title": "Threat Intelligence Analyst, Asset Tracer",
-      "company": "TRM Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T06:40:03+00:00"
-    },
-    {
-      "title": "Talent Operations",
-      "company": "ONE",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-05T06:20:02+00:00"
     }
   ],
-  "last_updated": "2026-12-06T21:28:58.826225",
+  "last_updated": "2026-12-07T02:48:23.498429",
   "total": 30,
-  "new": 10
+  "new": 11
 }

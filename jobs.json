@@ -1,74 +1,197 @@
 {
   "jobs": [
     {
-      "title": "Gitlab Engineering Manager Architecture Engineering Async",
-      "company": "GITLAB",
+      "title": "Specialist, Customer Experience",
+      "company": "Zocdoc",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-architecture-engineering-async",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-07T01:40:10+00:00"
     },
     {
-      "title": "Gitlab Enablement Operations Manager",
-      "company": "GITLAB",
+      "title": "Staff Integration Engineer",
+      "company": "\u00c5\u008cURA",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-enablement-operations-manager",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-07T01:00:12+00:00"
     },
     {
-      "title": "Reddit Senior Frontend Software Engineer Consumer Engineering",
-      "company": "REDDIT",
+      "title": "Senior Integration Engineer",
+      "company": "\u00c5\u008cURA",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-07T00:40:04+00:00"
     },
     {
-      "title": "Upstart Senior Product Designer Growth",
-      "company": "UPSTART",
+      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+      "company": "Grafana Labs",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-07T00:00:06+00:00"
     },
     {
-      "title": "Nogigiddy Remote Data Entry Clerk 7",
-      "company": "NOGIGIDDY",
+      "title": "Senior Security Engineer AI and Cloud",
+      "company": "SimSpace Corporation",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "source": "RemoteOK",
+      "tags": [
+        "infosec",
+        "design",
+        "sys admin",
+        "technical",
+        "customer support",
+        "dev",
+        "testing",
+        "marketing",
+        "exec",
+        "analyst",
+        "finance",
+        "cloud",
+        "git",
+        "api",
+        "senior",
+        "ops",
+        "legal",
+        "sales",
+        "medical",
+        "engineer",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T16:00:27+00:00"
     },
     {
-      "title": "Sezzle Senior Payments Engineer Acquiring Payment Processing 1",
-      "company": "SEZZLE",
+      "title": "Software Engineer",
+      "company": "BHG Financial",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "source": "RemoteOK",
+      "tags": [
+        "dev",
+        "design",
+        "c sharp",
+        "react",
+        "redis",
+        "front end",
+        "education",
+        "full stack",
+        "docker",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "web dev",
+        "quality assurance",
+        "finance",
+        "c",
+        "git",
+        "typescript",
+        "api",
+        "microsoft",
+        "exec",
+        "ops",
+        "excel",
+        "stats",
+        "medical",
+        "engineer",
+        "recruiter",
+        "backend",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T16:00:20+00:00"
     },
     {
-      "title": "Lemon Io Senior Net Developer",
-      "company": "LEMON IO",
+      "title": "Quality Assurance Engineer (Enterprise Solutions)",
+      "company": "CFRA Research",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T15:40:04+00:00"
     },
     {
-      "title": "Turtles Customer Happiness Advocate Remote Canada",
-      "company": "TURTLES",
+      "title": "Sr. Product Designer",
+      "company": "Tithely",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/turtles-customer-happiness-advocate-remote-canada",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+      "source": "RemoteOK",
+      "tags": [
+        "design"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T15:20:07+00:00"
     },
     {
-      "title": "Formidable Chief Growth Officer",
-      "company": "FORMIDABLE",
+      "title": "Data Scientist, Equity Research",
+      "company": "CFRA Research",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/formidable-chief-growth-officer",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T14:40:06+00:00"
     },
     {
-      "title": "Upstart Product Quality Manager Unsecured Lending",
-      "company": "UPSTART",
+      "title": "Staff DevOps Engineer",
+      "company": "ProphetX",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T14:20:09+00:00"
+    },
+    {
+      "title": "Account Director",
+      "company": "Gravity Global",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T14:00:04+00:00"
+    },
+    {
+      "title": "Implementation Engineer - Contract",
+      "company": "Intermedia",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-06T12:40:08+00:00"
     },
     {
       "title": "Associate Attorney",
@@ -173,153 +296,9 @@
       ],
       "salary": "",
       "posted": "2026-12-06T07:00:03+00:00"
-    },
-    {
-      "title": "Manager / Senior Manager - Advisory Services - Government Pricing",
-      "company": "IntegriChain",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T06:40:06+00:00"
-    },
-    {
-      "title": "Senior Power Delivery Project Manager",
-      "company": "AECOM",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T06:00:05+00:00"
-    },
-    {
-      "title": "Solutions Architect, Onchain Compliance - EMEA",
-      "company": "TRM Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T05:20:03+00:00"
-    },
-    {
-      "title": "Staff Accountant",
-      "company": "Juniper Square",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646",
-      "source": "RemoteOK",
-      "tags": [
-        "finance"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T05:00:04+00:00"
-    },
-    {
-      "title": "Country Manager, Brazil",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T04:40:03+00:00"
-    },
-    {
-      "title": "Regional Vice President, Spanish-Speaking Latin America",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T04:20:03+00:00"
-    },
-    {
-      "title": "Senior GTM Recruiter, APJ",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T04:00:05+00:00"
-    },
-    {
-      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T03:40:04+00:00"
-    },
-    {
-      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T03:20:05+00:00"
-    },
-    {
-      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
-      "company": "Grafana Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T02:40:04+00:00"
-    },
-    {
-      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
-      "company": "Grafana Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T02:20:05+00:00"
-    },
-    {
-      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-      "company": "Grafana Labs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-06T02:00:06+00:00"
     }
   ],
-  "last_updated": "2026-12-07T12:11:54.648068",
-  "total": 30,
-  "new": 20
+  "last_updated": "2026-12-08T02:01:33.890184",
+  "total": 20,
+  "new": 12
 }

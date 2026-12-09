@@ -1,24 +1,31 @@
 {
   "jobs": [
     {
-      "title": "Appgate Cybersecurity Inc Cloud Devops Engineer",
-      "company": "APPGATE",
+      "title": "Cortico X Llc Associate Principal Business Strategy",
+      "company": "CORTICO X",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer",
+      "url": "https://weworkremotely.com/remote-jobs/cortico-x-llc-associate-principal-business-strategy",
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Oscilar Chief Of Staff",
-      "company": "OSCILAR",
+      "title": "Upstart Senior Software Engineer Lifecycle",
+      "company": "UPSTART",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/oscilar-chief-of-staff",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-lifecycle",
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Upgrade Senior Principal Backend Software Engineer Decisioning",
-      "company": "UPGRADE",
+      "title": "Reddit Senior Machine Learning Systems Engineer",
+      "company": "REDDIT",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Mercury Senior Product Designer Invoicing",
+      "company": "MERCURY",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
       "source": "WeWorkRemotely"
     },
     {
@@ -26,13 +33,6 @@
       "company": "OKX",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Stripe People Process Optimization Specialist",
-      "company": "STRIPE",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
       "source": "WeWorkRemotely"
     },
     {
@@ -71,268 +71,255 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Technical Support Expert 2",
-      "company": "Twilio",
+      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+      "company": "M-Files",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
+      "url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
       "source": "RemoteOK",
       "tags": [
-        "customer support"
+        "other"
       ],
       "salary": "",
-      "posted": "2026-12-08T00:00:10+00:00"
+      "posted": "2026-12-08T10:40:08+00:00"
     },
     {
-      "title": "Partner Account Executive SMB North America Region India",
-      "company": "JumpCloud",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
-      "source": "RemoteOK",
-      "tags": [
-        "saas",
-        "exec",
-        "technical",
-        "marketing",
-        "travel",
-        "speech",
-        "finance",
-        "sales",
-        "recruiter"
-      ],
-      "salary": "",
-      "posted": "2026-12-08T00:00:10+00:00"
-    },
-    {
-      "title": "APAC Sales & Partnerships Manager",
-      "company": "Pulse iD",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T20:20:08+00:00"
-    },
-    {
-      "title": "Sales Development Representative",
-      "company": "ECP",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T20:00:09+00:00"
-    },
-    {
-      "title": "Sales and Marketing Manager",
+      "title": "Cloud Engineer - Remote - US",
       "company": "Valsoft Corporation",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T19:40:08+00:00"
-    },
-    {
-      "title": "Full Stack Java Engineer",
-      "company": "Miratech",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+      "url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-remote-us-valsoft-corporation-1138763",
       "source": "RemoteOK",
       "tags": [
         "programming"
       ],
       "salary": "",
-      "posted": "2026-12-07T19:20:08+00:00"
+      "posted": "2026-12-08T09:40:08+00:00"
     },
     {
-      "title": "Software and Analytics Solution Specialist",
-      "company": "Experian",
+      "title": "Platform Software Engineer - Staff/Principal",
+      "company": "Seeq",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T19:00:09+00:00"
-    },
-    {
-      "title": "Senior Solution Engineer, Healthcare & Life Science",
-      "company": "Snowflake",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
       "source": "RemoteOK",
       "tags": [
         "programming"
       ],
       "salary": "",
-      "posted": "2026-12-07T18:40:09+00:00"
+      "posted": "2026-12-08T09:20:21+00:00"
     },
     {
-      "title": "Customer Success Manager",
-      "company": "Esendex",
+      "title": "Sales Executive",
+      "company": "Valsoft Corporation",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T18:20:10+00:00"
-    },
-    {
-      "title": "Customer Success Manager, Strategic Accounts",
-      "company": "ECP",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T18:00:12+00:00"
-    },
-    {
-      "title": "Ellucian Banner Managed Services - Project Manager",
-      "company": "Kastech Software Solutions Group",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-ellucian-banner-managed-services-project-manager-kastech-software-solutions-group-1138723",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T17:40:22+00:00"
-    },
-    {
-      "title": "Implementation Specialist",
-      "company": "BusRight",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T17:00:59+00:00"
-    },
-    {
-      "title": "AI Incubation & Platform Specialist",
-      "company": "Snowflake",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-executive-valsoft-corporation-1138761",
       "source": "RemoteOK",
       "tags": [
         "sales"
       ],
       "salary": "",
-      "posted": "2026-12-07T16:20:23+00:00"
+      "posted": "2026-12-08T09:00:09+00:00"
     },
     {
-      "title": "Early Years Product Specialist",
-      "company": "NECSWS",
+      "title": "Business Development Manager (Account Executive) - East Coast",
+      "company": "Valsoft Corporation",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-development-manager-account-executive-east-coast-valsoft-corporation-1138760",
       "source": "RemoteOK",
       "tags": [
-        "product"
+        "sales"
       ],
       "salary": "",
-      "posted": "2026-12-07T16:00:35+00:00"
+      "posted": "2026-12-08T08:40:08+00:00"
     },
     {
-      "title": "Client Executive",
-      "company": "Clarium",
+      "title": "DevOps Engineer - Voice",
+      "company": "Intermedia",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
+      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
       "source": "RemoteOK",
       "tags": [
-        "saas",
-        "sys admin",
-        "consulting",
-        "exec",
-        "customer support",
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T08:20:09+00:00"
+    },
+    {
+      "title": "Team Lead, DevOps Engineer (Unite Services)",
+      "company": "Intermedia",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T08:00:10+00:00"
+    },
+    {
+      "title": "Commercial Account Executive",
+      "company": "UiPath",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-uipath-1138757",
+      "source": "RemoteOK",
+      "tags": [
+        "infosec",
+        "dev",
         "marketing",
-        "travel",
-        "finance",
         "c",
-        "senior",
-        "ops",
+        "legal",
         "sales",
-        "medical",
-        "engineer"
+        "golang",
+        "exec",
+        "digital nomad"
       ],
       "salary": "",
-      "posted": "2026-12-07T16:00:06+00:00"
+      "posted": "2026-12-08T08:00:05+00:00"
     },
     {
-      "title": "Equity Research Analyst, Industrials & Materials",
-      "company": "CFRA Research",
+      "title": "DevOps Engineer (Deployment)",
+      "company": "Intermedia",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715",
+      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756",
       "source": "RemoteOK",
       "tags": [
-        "other"
+        "devops"
       ],
       "salary": "",
-      "posted": "2026-12-07T11:00:05+00:00"
+      "posted": "2026-12-08T07:40:09+00:00"
     },
     {
-      "title": "Project Manager, Curriculum Adoption",
-      "company": "CommonLit",
+      "title": "Senior FIPS Security Evaluator",
+      "company": "SGS",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-project-manager-curriculum-adoption-commonlit-1138713",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754",
       "source": "RemoteOK",
       "tags": [
-        "exec"
+        "devops"
       ],
       "salary": "",
-      "posted": "2026-12-07T10:20:07+00:00"
+      "posted": "2026-12-08T07:00:09+00:00"
     },
     {
-      "title": "Junior Analytics Specialist",
-      "company": "Spiralyze",
+      "title": "Rail Systems Design Manager, Southern California",
+      "company": "AECOM",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-07T09:40:05+00:00"
-    },
-    {
-      "title": "Junior Talent Recruiter",
-      "company": "Spiralyze",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
+      "url": "https://remoteOK.com/remote-jobs/remote-rail-systems-design-manager-southern-california-aecom-1138753",
       "source": "RemoteOK",
       "tags": [
         "exec"
       ],
       "salary": "",
-      "posted": "2026-12-07T09:00:05+00:00"
+      "posted": "2026-12-08T06:40:07+00:00"
     },
     {
-      "title": "Head of Product",
-      "company": "Impruvon",
+      "title": "Labor Compliance Specialist - Construction",
+      "company": "AECOM",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
+      "url": "https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T06:20:07+00:00"
+    },
+    {
+      "title": "Supervisor, Project Coordination Team (Pacific Time Zone)",
+      "company": "J.S. Held LLC",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-supervisor-project-coordination-team-pacific-time-zone-j-s-held-llc-1138751",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T06:00:09+00:00"
+    },
+    {
+      "title": "Engineering Manager \u00e2\u0080\u0093 Backend",
+      "company": "Jitterbit",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T05:00:16+00:00"
+    },
+    {
+      "title": "Retail Business Development Manager",
+      "company": "NielsenIQ",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-retail-business-development-manager-nielseniq-1138747",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T04:40:09+00:00"
+    },
+    {
+      "title": "Strategic Solutions Engineer, East",
+      "company": "Glean",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745",
       "source": "RemoteOK",
       "tags": [
         "product"
       ],
       "salary": "",
-      "posted": "2026-12-07T08:00:07+00:00"
+      "posted": "2026-12-08T04:00:16+00:00"
+    },
+    {
+      "title": "Incident & Escalation Lead- Enterprise Customers",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-incident-escalation-lead-enterprise-customers-gitlab-1138744",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T03:40:12+00:00"
+    },
+    {
+      "title": "Senior Project Manager, Automation & AI Transformation",
+      "company": "Ensono",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T03:20:13+00:00"
+    },
+    {
+      "title": "Architect, Software Engineering",
+      "company": "Twilio",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T03:00:16+00:00"
+    },
+    {
+      "title": "GTM Program Manager, Pricing & Product Changes",
+      "company": "Stripe",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-gtm-program-manager-pricing-product-changes-stripe-1138741",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-08T02:40:13+00:00"
     }
   ],
-  "last_updated": "2026-12-09T00:00:17.659961",
+  "last_updated": "2026-12-09T11:00:59.444271",
   "total": 30,
-  "new": 21
+  "new": 24
 }

@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Flag Theory Junior Client Accounting Manager",
+      "company": "FLAG",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Formidable General Counsel",
       "company": "FORMIDABLE",
       "location": "Remote",
@@ -12,13 +19,6 @@
       "company": "CREDIT",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/credit-wellness-llc-inside-sales-account-executive",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Maverick Trading Remote Stock Options Trader Firm Funded Account Coaching Profit Share",
-      "company": "MAVERICK",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/maverick-trading-remote-stock-options-trader-firm-funded-account-coaching-profit-share",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,30 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Technical Account Manager - Trackman Range",
+      "company": "Trackman A/S",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "salary": "",
+      "posted": "2026-12-12T13:00:09+00:00"
+    },
+    {
+      "title": "Greater Chicago Sales Representative",
+      "company": "Trackman A/S",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-greater-chicago-sales-representative-trackman-a-s-1138900",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-12T12:40:13+00:00"
     },
     {
       "title": "Fraud Intelligence Analyst, Healthcare",
@@ -285,33 +309,9 @@
       ],
       "salary": "",
       "posted": "2026-12-11T20:20:07+00:00"
-    },
-    {
-      "title": "Staff Engineer - Contact Center Call Routing Engineer",
-      "company": "BETSOL",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-11T19:00:10+00:00"
-    },
-    {
-      "title": "Senior Software Engineer (Backend, C#/.NET)",
-      "company": "Climavision",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-11T18:40:08+00:00"
     }
   ],
-  "last_updated": "2026-12-13T05:56:02.301506",
+  "last_updated": "2026-12-13T20:57:32.799582",
   "total": 30,
-  "new": 20
+  "new": 3
 }

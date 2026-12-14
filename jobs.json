@@ -71,28 +71,52 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Technical Account Manager - Trackman Range",
-      "company": "Trackman A/S",
+      "title": "Staff Backend Engineer, Unified Search and Query API",
+      "company": "GitLab",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
       "source": "RemoteOK",
       "tags": [
-        "exec"
+        "programming"
       ],
       "salary": "",
-      "posted": "2026-12-12T13:00:09+00:00"
+      "posted": "2026-12-13T01:40:16+00:00"
     },
     {
-      "title": "Greater Chicago Sales Representative",
-      "company": "Trackman A/S",
+      "title": "Associate Mainframe Systems Programmer - Network",
+      "company": "Ensono",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-greater-chicago-sales-representative-trackman-a-s-1138900",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906",
       "source": "RemoteOK",
       "tags": [
-        "marketing"
+        "programming"
       ],
       "salary": "",
-      "posted": "2026-12-12T12:40:13+00:00"
+      "posted": "2026-12-13T01:20:08+00:00"
+    },
+    {
+      "title": "Senior Backend Engineer, GitLab Orbit",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-13T01:00:08+00:00"
+    },
+    {
+      "title": "Senior IT Systems Engineer",
+      "company": "Pantheon Systems, Inc",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-13T00:40:09+00:00"
     },
     {
       "title": "Fraud Intelligence Analyst, Healthcare",
@@ -119,18 +143,6 @@
       "posted": "2026-12-12T04:00:08+00:00"
     },
     {
-      "title": "Fraud Intelligence Analyst, Public Sector",
-      "company": "SentiLink",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T03:40:08+00:00"
-    },
-    {
       "title": "Staff Software Engineer, Blockchain",
       "company": "Paxos",
       "location": "Remote",
@@ -153,18 +165,6 @@
       ],
       "salary": "",
       "posted": "2026-12-12T03:00:08+00:00"
-    },
-    {
-      "title": "Principal Partner Manager - Channels (AMER GSI)",
-      "company": "Datadog",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T02:40:09+00:00"
     },
     {
       "title": "National Partner Manager - Managed Services Providers (Northeast )",
@@ -311,7 +311,7 @@
       "posted": "2026-12-11T20:20:07+00:00"
     }
   ],
-  "last_updated": "2026-12-13T20:57:32.799582",
+  "last_updated": "2026-12-14T09:24:19.482635",
   "total": 30,
-  "new": 3
+  "new": 4
 }

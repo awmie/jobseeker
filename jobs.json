@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Coinbase Senior Engineering Manager Ai Foundations",
+      "company": "COINBASE",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Flag Theory Junior Client Accounting Manager",
       "company": "FLAG",
       "location": "Remote",
@@ -64,11 +71,52 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Upstart Product Quality Manager Unsecured Lending",
-      "company": "UPSTART",
+      "title": "Senior/Staff Engineer - Agent Shield",
+      "company": "Twilio",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-14T01:40:09+00:00"
+    },
+    {
+      "title": "AI Software Engineer",
+      "company": "Ensono",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-14T00:20:08+00:00"
+    },
+    {
+      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-14T00:00:09+00:00"
+    },
+    {
+      "title": "Regional Sales Director - Commercial, New York",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-13T17:00:09+00:00"
     },
     {
       "title": "Staff Backend Engineer, Unified Search and Query API",
@@ -81,18 +129,6 @@
       ],
       "salary": "",
       "posted": "2026-12-13T01:40:16+00:00"
-    },
-    {
-      "title": "Associate Mainframe Systems Programmer - Network",
-      "company": "Ensono",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-13T01:20:08+00:00"
     },
     {
       "title": "Senior Backend Engineer, GitLab Orbit",
@@ -117,30 +153,6 @@
       ],
       "salary": "",
       "posted": "2026-12-13T00:40:09+00:00"
-    },
-    {
-      "title": "Fraud Intelligence Analyst, Healthcare",
-      "company": "SentiLink",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T04:20:08+00:00"
-    },
-    {
-      "title": "Fraud Intelligence Analyst, AML",
-      "company": "SentiLink",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T04:00:08+00:00"
     },
     {
       "title": "Staff Software Engineer, Blockchain",
@@ -203,18 +215,6 @@
       "posted": "2026-12-12T01:40:09+00:00"
     },
     {
-      "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
-      "company": "Qualtrics",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T01:20:09+00:00"
-    },
-    {
       "title": "Sr. Revenue Management Services Advisor",
       "company": "Model N",
       "location": "Remote",
@@ -227,18 +227,6 @@
       "posted": "2026-12-12T01:00:08+00:00"
     },
     {
-      "title": "Temporary Power BI Specialist",
-      "company": "LSA HR",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-temporary-power-bi-specialist-lsa-hr-1138888",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T00:40:13+00:00"
-    },
-    {
       "title": "Project Manager, Commercialization",
       "company": "Lyra Health",
       "location": "Remote",
@@ -249,18 +237,6 @@
       ],
       "salary": "",
       "posted": "2026-12-12T00:20:07+00:00"
-    },
-    {
-      "title": "Member Support Specialist",
-      "company": "Lyra Health",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T00:00:11+00:00"
     },
     {
       "title": "Senior Mechanical Engineer - US Remote",
@@ -309,9 +285,33 @@
       ],
       "salary": "",
       "posted": "2026-12-11T20:20:07+00:00"
+    },
+    {
+      "title": "Staff Engineer - Contact Center Call Routing Engineer",
+      "company": "BETSOL",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-11T19:00:10+00:00"
+    },
+    {
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "company": "Climavision",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-11T18:40:08+00:00"
     }
   ],
-  "last_updated": "2026-12-14T09:24:19.482635",
+  "last_updated": "2026-12-15T06:53:23.398881",
   "total": 30,
-  "new": 4
+  "new": 5
 }

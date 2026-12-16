@@ -1,10 +1,17 @@
 {
   "jobs": [
     {
-      "title": "Coinbase Senior Engineering Manager Ai Foundations",
-      "company": "COINBASE",
+      "title": "Oasis Marketing Solutions Healthcare Sales Specialist",
+      "company": "OASIS",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations",
+      "url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Crossfit Director Product Design",
+      "company": "CROSSFIT",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/crossfit-director-product-design",
       "source": "WeWorkRemotely"
     },
     {
@@ -12,13 +19,6 @@
       "company": "FLAG",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Formidable General Counsel",
-      "company": "FORMIDABLE",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/formidable-general-counsel",
       "source": "WeWorkRemotely"
     },
     {
@@ -71,247 +71,259 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Senior/Staff Engineer - Agent Shield",
-      "company": "Twilio",
+      "title": "Safety Engineer (Backend Leaning)",
+      "company": "ElevenLabs",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
+      "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
       "source": "RemoteOK",
       "tags": [
         "programming"
       ],
       "salary": "",
-      "posted": "2026-12-14T01:40:09+00:00"
+      "posted": "2026-12-15T02:40:21+00:00"
     },
     {
-      "title": "AI Software Engineer",
-      "company": "Ensono",
+      "title": "Content Marketing Manager",
+      "company": "Salesloft",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
       "source": "RemoteOK",
       "tags": [
-        "programming"
+        "marketing"
       ],
       "salary": "",
-      "posted": "2026-12-14T00:20:08+00:00"
+      "posted": "2026-12-15T01:00:23+00:00"
     },
     {
-      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
-      "company": "GitLab",
+      "title": "Splunk SOAR Engineer II",
+      "company": "UV Cyber",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
+      "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
       "source": "RemoteOK",
       "tags": [
-        "programming"
+        "devops"
       ],
       "salary": "",
-      "posted": "2026-12-14T00:00:09+00:00"
+      "posted": "2026-12-15T00:20:23+00:00"
     },
     {
-      "title": "Regional Sales Director - Commercial, New York",
-      "company": "ClickHouse",
+      "title": "Accounting Specialist Philippines",
+      "company": "Cloudbeds",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
+      "url": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964",
+      "source": "RemoteOK",
+      "tags": [
+        "accounting",
+        "technical",
+        "customer support",
+        "dev",
+        "finance",
+        "exec",
+        "ops",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T00:00:30+00:00"
+    },
+    {
+      "title": "Product Owner, Integrations",
+      "company": "agiloft",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T00:00:21+00:00"
+    },
+    {
+      "title": "SMB Onboarding Coach",
+      "company": "Cloudbeds",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962",
+      "source": "RemoteOK",
+      "tags": [
+        "sys admin",
+        "customer support",
+        "dev",
+        "exec",
+        "ops",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T00:00:18+00:00"
+    },
+    {
+      "title": "Director of Marketing - Clinical Data",
+      "company": "Veeva Systems",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-of-marketing-clinical-data-veeva-systems-1138961",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-14T22:40:20+00:00"
+    },
+    {
+      "title": "Technical Support Manager - Clinical Research Sites",
+      "company": "Veeva Systems",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-manager-clinical-research-sites-veeva-systems-1138960",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-14T22:20:21+00:00"
+    },
+    {
+      "title": "Inside Sales Representative 2 - Own Quota",
+      "company": "Adobe",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-inside-sales-representative-2-own-quota-adobe-1138959",
       "source": "RemoteOK",
       "tags": [
         "sales"
       ],
       "salary": "",
-      "posted": "2026-12-13T17:00:09+00:00"
+      "posted": "2026-12-14T22:00:21+00:00"
     },
     {
-      "title": "Staff Backend Engineer, Unified Search and Query API",
-      "company": "GitLab",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "company": "ElevenLabs",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
       "source": "RemoteOK",
       "tags": [
         "programming"
       ],
       "salary": "",
-      "posted": "2026-12-13T01:40:16+00:00"
+      "posted": "2026-12-14T21:40:20+00:00"
     },
     {
-      "title": "Senior Backend Engineer, GitLab Orbit",
-      "company": "GitLab",
+      "title": "Principal Sales Compensation Consultant",
+      "company": "Guidewire",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-13T01:00:08+00:00"
-    },
-    {
-      "title": "Senior IT Systems Engineer",
-      "company": "Pantheon Systems, Inc",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-13T00:40:09+00:00"
-    },
-    {
-      "title": "Staff Software Engineer, Blockchain",
-      "company": "Paxos",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T03:20:08+00:00"
-    },
-    {
-      "title": "Senior Partner Manager - Alliances (DACH)",
-      "company": "Datadog",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T03:00:08+00:00"
-    },
-    {
-      "title": "National Partner Manager - Managed Services Providers (Northeast )",
-      "company": "Everpure",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-national-partner-manager-managed-services-providers-northeast-everpure-1138893",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-sales-compensation-consultant-guidewire-1138957",
       "source": "RemoteOK",
       "tags": [
         "sales"
       ],
       "salary": "",
-      "posted": "2026-12-12T02:20:08+00:00"
+      "posted": "2026-12-14T21:20:39+00:00"
     },
     {
-      "title": "Senior Product Marketing Manager (maternity leave coverage)",
-      "company": "Salsify",
+      "title": "Account Executive - Midmarket VAST",
+      "company": "Zoom",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-midmarket-vast-zoom-1138956",
       "source": "RemoteOK",
       "tags": [
-        "marketing"
+        "sales"
       ],
       "salary": "",
-      "posted": "2026-12-12T02:00:09+00:00"
+      "posted": "2026-12-14T21:00:22+00:00"
     },
     {
-      "title": "Senior Product Marketing Manager, Retail",
-      "company": "Qualtrics",
+      "title": "Senior IT Program Manager",
+      "company": "Murmuration",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T01:40:09+00:00"
-    },
-    {
-      "title": "Sr. Revenue Management Services Advisor",
-      "company": "Model N",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T01:00:08+00:00"
-    },
-    {
-      "title": "Project Manager, Commercialization",
-      "company": "Lyra Health",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-12T00:20:07+00:00"
-    },
-    {
-      "title": "Senior Mechanical Engineer - US Remote",
-      "company": "AECOM",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-11T22:00:08+00:00"
-    },
-    {
-      "title": "PV Project Director",
-      "company": "Ergomed",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-pv-project-director-ergomed-1138884",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-it-program-manager-murmuration-1138955",
       "source": "RemoteOK",
       "tags": [
         "exec"
       ],
       "salary": "",
-      "posted": "2026-12-11T21:40:08+00:00"
+      "posted": "2026-12-14T20:40:37+00:00"
     },
     {
-      "title": "Executive Business Partner (Executive Assistant)",
-      "company": "The Nielsen Company",
+      "title": "Media Operations Associate Director",
+      "company": "EVERSANA",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+      "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
       "source": "RemoteOK",
       "tags": [
-        "other"
+        "exec"
       ],
       "salary": "",
-      "posted": "2026-12-11T20:40:07+00:00"
+      "posted": "2026-12-14T20:20:21+00:00"
     },
     {
-      "title": "Advertising Content Intern",
-      "company": "Benzinga",
+      "title": "Account Executive, Commercial, KSA",
+      "company": "Zoom",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-ksa-zoom-1138953",
       "source": "RemoteOK",
       "tags": [
-        "marketing"
+        "sales"
       ],
       "salary": "",
-      "posted": "2026-12-11T20:20:07+00:00"
+      "posted": "2026-12-14T20:00:23+00:00"
     },
     {
-      "title": "Staff Engineer - Contact Center Call Routing Engineer",
-      "company": "BETSOL",
+      "title": "Account Executive, Supplier Network - 11996",
+      "company": "Coupa",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-supplier-network-11996-coupa-1138949",
       "source": "RemoteOK",
       "tags": [
-        "programming"
+        "sales"
       ],
       "salary": "",
-      "posted": "2026-12-11T19:00:10+00:00"
+      "posted": "2026-12-14T18:40:23+00:00"
     },
     {
-      "title": "Senior Software Engineer (Backend, C#/.NET)",
-      "company": "Climavision",
+      "title": "Sales Enablement Manager",
+      "company": "Think Ahead",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-enablement-manager-think-ahead-1138948",
       "source": "RemoteOK",
       "tags": [
-        "programming"
+        "product"
       ],
       "salary": "",
-      "posted": "2026-12-11T18:40:08+00:00"
+      "posted": "2026-12-14T18:20:21+00:00"
+    },
+    {
+      "title": "Marketing QA Specialist",
+      "company": "ONE",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-marketing-qa-specialist-one-1138946",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-14T17:40:23+00:00"
+    },
+    {
+      "title": "Business Development - Alliances",
+      "company": "Kyndryl",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-development-alliances-kyndryl-1138945",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-14T17:20:25+00:00"
+    },
+    {
+      "title": "Manager, Channel Sales - United Kingdom",
+      "company": "JumpCloud",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-channel-sales-united-kingdom-jumpcloud-1138943",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-14T16:40:24+00:00"
     }
   ],
-  "last_updated": "2026-12-15T06:53:23.398881",
+  "last_updated": "2026-12-16T02:43:53.658862",
   "total": 30,
-  "new": 5
+  "new": 22
 }

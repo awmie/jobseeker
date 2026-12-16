@@ -1,6 +1,27 @@
 {
   "jobs": [
     {
+      "title": "Ecp Director Product Design",
+      "company": "ECP",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/ecp-director-product-design",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Collaboration Ai Senior Software Engineer 1",
+      "company": "COLLABORATION AI",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Sanctuary Computer Head Of Technology 1",
+      "company": "SANCTUARY",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Nogigiddy Entry Level Account Manager 4",
       "company": "NOGIGIDDY",
       "location": "Remote",
@@ -22,24 +43,10 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Crossfit Director Product Design",
-      "company": "CROSSFIT",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/crossfit-director-product-design",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Credit Wellness Llc Inside Sales Account Executive",
       "company": "CREDIT",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/credit-wellness-llc-inside-sales-account-executive",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "A Team Senior Independent Ai Engineer Architect",
-      "company": "A",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
       "source": "WeWorkRemotely"
     },
     {
@@ -64,23 +71,56 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Elvoro Ai Creative Engineer Social Media",
-      "company": "ELVORO AI",
+      "title": "Staff Engineer AI Native Commerce",
+      "company": "Reign",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Senior Front-End Engineer",
-      "company": "CDW",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-front-end-engineer-cdw-1139006",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
       "source": "RemoteOK",
       "tags": [
-        "programming"
+        "marketing",
+        "ops",
+        "engineer",
+        "ecommerce",
+        "shopify"
       ],
       "salary": "",
-      "posted": "2026-12-15T13:40:08+00:00"
+      "posted": "2026-12-15T16:00:22+00:00"
+    },
+    {
+      "title": "Panel Content Manager",
+      "company": "M3USA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T15:20:07+00:00"
+    },
+    {
+      "title": "Lead Customer Value Consultant - Germany",
+      "company": "Tricentis",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T14:40:10+00:00"
+    },
+    {
+      "title": "Talent Development Internship (Master's or PHD)",
+      "company": "J.S. Held LLC",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-development-internship-masters-or-phd-j-s-held-llc-1139009",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "salary": "",
+      "posted": "2026-12-15T14:20:07+00:00"
     },
     {
       "title": "Sales & Solutions Specialist",
@@ -273,45 +313,9 @@
       ],
       "salary": "",
       "posted": "2026-12-15T04:40:20+00:00"
-    },
-    {
-      "title": "SaaS Account Executive, North America",
-      "company": "Machinio",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-saas-account-executive-north-america-machinio-1138977",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T04:00:22+00:00"
-    },
-    {
-      "title": "Staff Product Designer, AI Agents",
-      "company": "Oscilar",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T03:40:20+00:00"
-    },
-    {
-      "title": "Public Sector Partnerships - US",
-      "company": "ElevenLabs",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T03:20:20+00:00"
     }
   ],
-  "last_updated": "2026-12-16T13:45:41.248713",
+  "last_updated": "2026-12-16T21:56:47.352660",
   "total": 30,
-  "new": 21
+  "new": 6
 }

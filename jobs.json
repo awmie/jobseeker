@@ -71,6 +71,66 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Account Executive,  Executive (San Diego)",
+      "company": "Everpure",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T01:40:07+00:00"
+    },
+    {
+      "title": "Senior Sales Engineer - Ohio",
+      "company": "Saviynt",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T01:20:07+00:00"
+    },
+    {
+      "title": "Customer Marketing Lead",
+      "company": "Lyra Health",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T00:40:08+00:00"
+    },
+    {
+      "title": "Scheduling Coordinator",
+      "company": "Magnals",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T00:20:06+00:00"
+    },
+    {
+      "title": "Referral Operations Representative (Bilingual - Spanish)",
+      "company": "Foodsmart",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T00:00:09+00:00"
+    },
+    {
       "title": "Staff Engineer AI Native Commerce",
       "company": "Reign",
       "location": "Remote",
@@ -253,69 +313,9 @@
       ],
       "salary": "",
       "posted": "2026-12-15T06:40:21+00:00"
-    },
-    {
-      "title": "Leadership Development & Culture Lead",
-      "company": "NielsenIQ",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-leadership-development-culture-lead-nielseniq-1138984",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T06:20:21+00:00"
-    },
-    {
-      "title": "Hefty (WoW Forever) \u00e2\u0080\u0093 Artist / Graphic Designer",
-      "company": "GAMURS Group",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982",
-      "source": "RemoteOK",
-      "tags": [
-        "design"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T05:40:20+00:00"
-    },
-    {
-      "title": "Hefty (WoW Forever) \u00e2\u0080\u0093 Content Creator",
-      "company": "GAMURS Group",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-content-creator-gamurs-group-1138981",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T05:20:23+00:00"
-    },
-    {
-      "title": "Account Manager",
-      "company": "Valsoft Corporation",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-valsoft-corporation-1138980",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T05:00:21+00:00"
-    },
-    {
-      "title": "Implementation Consultant",
-      "company": "Valsoft Corporation",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-implementation-consultant-valsoft-corporation-1138979",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T04:40:20+00:00"
     }
   ],
-  "last_updated": "2026-12-16T21:56:47.352660",
+  "last_updated": "2026-12-17T02:04:25.015045",
   "total": 30,
-  "new": 6
+  "new": 5
 }

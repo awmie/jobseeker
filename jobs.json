@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Garden3D Head Of Marketing Communications 1",
+      "company": "GARDEN3D",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Collaboration Ai Senior Software Engineer 1",
       "company": "COLLABORATION AI",
       "location": "Remote",
@@ -40,13 +47,6 @@
       "company": "CROSSFIT",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/crossfit-director-product-design",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Credit Wellness Llc Inside Sales Account Executive",
-      "company": "CREDIT",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/credit-wellness-llc-inside-sales-account-executive",
       "source": "WeWorkRemotely"
     },
     {
@@ -311,7 +311,7 @@
       "posted": "2026-12-16T00:40:08+00:00"
     }
   ],
-  "last_updated": "2026-12-17T15:13:01.593277",
+  "last_updated": "2026-12-17T19:45:27.644778",
   "total": 30,
-  "new": 9
+  "new": 1
 }

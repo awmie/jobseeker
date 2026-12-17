@@ -1,13 +1,6 @@
 {
   "jobs": [
     {
-      "title": "Ecp Director Product Design",
-      "company": "ECP",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/ecp-director-product-design",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Collaboration Ai Senior Software Engineer 1",
       "company": "COLLABORATION AI",
       "location": "Remote",
@@ -43,6 +36,13 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Crossfit Director Product Design",
+      "company": "CROSSFIT",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/crossfit-director-product-design",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Credit Wellness Llc Inside Sales Account Executive",
       "company": "CREDIT",
       "location": "Remote",
@@ -69,6 +69,102 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Customer Success Manager (E-Invoicing)",
+      "company": "Thomson Reuters",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T07:00:08+00:00"
+    },
+    {
+      "title": "Commercial Account Executive (Korea)",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-korea-clickhouse-1139036",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T06:20:06+00:00"
+    },
+    {
+      "title": "Creative Strategy Manager",
+      "company": "PerformYard",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T06:00:10+00:00"
+    },
+    {
+      "title": "HealthShare Engineer (Remote Opportunity)",
+      "company": "VetsEZ",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T05:40:06+00:00"
+    },
+    {
+      "title": "Sr. Director, Sales - Retail Analytics",
+      "company": "NielsenIQ",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T05:20:07+00:00"
+    },
+    {
+      "title": "Territory Sales Specialist - CNS - San Antonio/Austin",
+      "company": "EVERSANA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T04:00:07+00:00"
+    },
+    {
+      "title": "Senior Sales Engineer - Atlanta, GA",
+      "company": "Saviynt",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T03:40:06+00:00"
+    },
+    {
+      "title": "Product Marketing Manager (B2B)",
+      "company": "Salsify",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-16T03:00:08+00:00"
     },
     {
       "title": "Account Executive,  Executive (San Diego)",
@@ -217,105 +313,9 @@
       ],
       "salary": "",
       "posted": "2026-12-15T12:40:22+00:00"
-    },
-    {
-      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
-      "company": "BrowserStack",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T12:20:22+00:00"
-    },
-    {
-      "title": "Talent Acquisition Consultant",
-      "company": "BrowserStack",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T09:40:22+00:00"
-    },
-    {
-      "title": "Senior Applied Research Scientist \u00e2\u0080\u0093 Computational Geometry and Meshing",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T09:00:22+00:00"
-    },
-    {
-      "title": "Senior Reliability Engineer, DGX Cloud",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T08:40:21+00:00"
-    },
-    {
-      "title": "Senior Forward Deployed Engineer, Post-Training",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T08:20:21+00:00"
-    },
-    {
-      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
-      "company": "BrowserStack",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T08:00:22+00:00"
-    },
-    {
-      "title": "Enterprise Account Executive - Major Accounts, Minnesota",
-      "company": "Darktrace",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-major-accounts-minnesota-darktrace-1138987",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T07:20:21+00:00"
-    },
-    {
-      "title": "Product Marketing Operations Director",
-      "company": "Workiva",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-15T06:40:21+00:00"
     }
   ],
-  "last_updated": "2026-12-17T02:04:25.015045",
+  "last_updated": "2026-12-17T08:20:02.550235",
   "total": 30,
-  "new": 5
+  "new": 8
 }

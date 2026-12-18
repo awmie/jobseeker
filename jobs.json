@@ -71,6 +71,78 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
+      "company": "Syneos Health",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health-1139087",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T07:00:08+00:00"
+    },
+    {
+      "title": "SDE II Frontend (Contract)",
+      "company": "Netomi",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T06:40:06+00:00"
+    },
+    {
+      "title": "Service Operations Lead",
+      "company": "Valsoft Corporation",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T05:40:07+00:00"
+    },
+    {
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+      "source": "RemoteOK",
+      "tags": [
+        "design"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T05:20:06+00:00"
+    },
+    {
+      "title": "Senior Frontend Engineer (React",
+      "company": "FinStrat Management",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T05:00:08+00:00"
+    },
+    {
+      "title": "Senior Deal Desk Manager",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T02:40:07+00:00"
+    },
+    {
       "title": "Strategic Account Executive, France",
       "company": "GitLab",
       "location": "Remote",
@@ -237,81 +309,9 @@
       ],
       "salary": "",
       "posted": "2026-12-16T07:00:08+00:00"
-    },
-    {
-      "title": "Commercial Account Executive (Korea)",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-korea-clickhouse-1139036",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T06:20:06+00:00"
-    },
-    {
-      "title": "Creative Strategy Manager",
-      "company": "PerformYard",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T06:00:10+00:00"
-    },
-    {
-      "title": "HealthShare Engineer (Remote Opportunity)",
-      "company": "VetsEZ",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T05:40:06+00:00"
-    },
-    {
-      "title": "Sr. Director, Sales - Retail Analytics",
-      "company": "NielsenIQ",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T05:20:07+00:00"
-    },
-    {
-      "title": "Territory Sales Specialist - CNS - San Antonio/Austin",
-      "company": "EVERSANA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T04:00:07+00:00"
-    },
-    {
-      "title": "Senior Sales Engineer - Atlanta, GA",
-      "company": "Saviynt",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T03:40:06+00:00"
     }
   ],
-  "last_updated": "2026-12-18T02:13:24.988376",
+  "last_updated": "2026-12-18T08:20:44.417307",
   "total": 30,
-  "new": 4
+  "new": 6
 }

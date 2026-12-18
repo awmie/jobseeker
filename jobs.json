@@ -71,6 +71,54 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Strategic Account Executive, France",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T01:20:07+00:00"
+    },
+    {
+      "title": "Strategic Account Executive (Hunter)",
+      "company": "Salsify",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T00:40:07+00:00"
+    },
+    {
+      "title": "Agentic Growth & Conversion Specialist (Remote)",
+      "company": "Decile Group",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T00:20:33+00:00"
+    },
+    {
+      "title": "Territory Account Executive - Indianapolis, Ohio Valley",
+      "company": "Saviynt",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-17T00:00:12+00:00"
+    },
+    {
       "title": "Principal Technical Support Engineer",
       "company": "Red Hat",
       "location": "Remote",
@@ -261,57 +309,9 @@
       ],
       "salary": "",
       "posted": "2026-12-16T03:40:06+00:00"
-    },
-    {
-      "title": "Product Marketing Manager (B2B)",
-      "company": "Salsify",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T03:00:08+00:00"
-    },
-    {
-      "title": "Account Executive,  Executive (San Diego)",
-      "company": "Everpure",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T01:40:07+00:00"
-    },
-    {
-      "title": "Senior Sales Engineer - Ohio",
-      "company": "Saviynt",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T01:20:07+00:00"
-    },
-    {
-      "title": "Customer Marketing Lead",
-      "company": "Lyra Health",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-16T00:40:08+00:00"
     }
   ],
-  "last_updated": "2026-12-17T23:07:13.847553",
+  "last_updated": "2026-12-18T02:13:24.988376",
   "total": 30,
-  "new": 0
+  "new": 4
 }

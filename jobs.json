@@ -71,6 +71,54 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Enterprise Account Executive",
+      "company": "Zoom",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T15:20:08+00:00"
+    },
+    {
+      "title": "Sr. Corporate Account Executive (Remote, NZD)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T14:20:08+00:00"
+    },
+    {
+      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T14:00:12+00:00"
+    },
+    {
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "company": "Motorola Solutions",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T13:40:09+00:00"
+    },
+    {
       "title": "Strategist, Customer Advocacy Programs",
       "company": "Zoom",
       "location": "Remote",
@@ -281,57 +329,9 @@
       ],
       "salary": "",
       "posted": "2026-12-18T04:20:06+00:00"
-    },
-    {
-      "title": "Solutions Architect - Sweden",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T04:00:06+00:00"
-    },
-    {
-      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T03:20:06+00:00"
-    },
-    {
-      "title": "Engineering Manager, Architecture Engineering",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T03:00:07+00:00"
-    },
-    {
-      "title": "Director, Data Science",
-      "company": "Calm.com",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T02:40:18+00:00"
     }
   ],
-  "last_updated": "2026-12-19T13:38:22.574683",
+  "last_updated": "2026-12-19T17:54:10.387947",
   "total": 30,
-  "new": 10
+  "new": 4
 }

@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Code4Ai Python Coding Ai Trainer",
+      "company": "CODE4AI",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Grouse Software Labs Inc Part Time Growth Marketing Manager 4",
       "company": "GROUSE",
       "location": "Remote",
@@ -19,13 +26,6 @@
       "company": "HI",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Podcasthub Podcast Distribution Growth Manager",
-      "company": "PODCASTHUB",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/podcasthub-podcast-distribution-growth-manager",
       "source": "WeWorkRemotely"
     },
     {
@@ -331,7 +331,7 @@
       "posted": "2026-12-18T04:20:06+00:00"
     }
   ],
-  "last_updated": "2026-12-19T17:54:10.387947",
+  "last_updated": "2026-12-19T20:48:20.711062",
   "total": 30,
-  "new": 4
+  "new": 1
 }

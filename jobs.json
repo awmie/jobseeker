@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Grouse Software Labs Inc Part Time Growth Marketing Manager 4",
+      "company": "GROUSE",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Expensify Customer Success Manager",
       "company": "EXPENSIFY",
       "location": "Remote",
@@ -19,13 +26,6 @@
       "company": "PODCASTHUB",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/podcasthub-podcast-distribution-growth-manager",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Garden3D Head Of Marketing Communications 1",
-      "company": "GARDEN3D",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,132 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Creator & Social Marketing Manager",
+      "company": "Duolingo",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-creator-social-marketing-manager-duolingo-1139125",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T02:00:08+00:00"
+    },
+    {
+      "title": "Senior Manager of NBX Decisioning Strategy",
+      "company": "Bounteous",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T01:40:07+00:00"
+    },
+    {
+      "title": "IT Procurement Specialist",
+      "company": "Xsolla",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T01:00:16+00:00"
+    },
+    {
+      "title": "Account Executive, Ad Sales",
+      "company": "Z1 Tech",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-ad-sales-z1-tech-1139121",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T00:40:07+00:00"
+    },
+    {
+      "title": "Controller",
+      "company": "Kaizen",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-controller-kaizen-1139119",
+      "source": "RemoteOK",
+      "tags": [
+        "controller",
+        "design",
+        "sys admin",
+        "technical",
+        "customer support",
+        "dev",
+        "marketing",
+        "accounting",
+        "payroll",
+        "virtual assistant",
+        "finance",
+        "exec",
+        "ops",
+        "legal",
+        "sales",
+        "medical",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T00:00:58+00:00"
+    },
+    {
+      "title": "Firearms and Ammunition Specialist",
+      "company": "Prointegrate",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
+      "source": "RemoteOK",
+      "tags": [
+        "hr",
+        "education",
+        "technical",
+        "customer support",
+        "testing",
+        "assembly",
+        "content writing",
+        "ops"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T00:00:46+00:00"
+    },
+    {
+      "title": "Senior Software Engineer AI Enablement",
+      "company": "NinjaOne",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "source": "RemoteOK",
+      "tags": [
+        "dev",
+        "design",
+        "customer support",
+        "exec",
+        "senior",
+        "ops",
+        "engineer",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T00:00:40+00:00"
+    },
+    {
+      "title": "Bilingual Contact Center Specialist",
+      "company": "Protective Life",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-18T00:00:08+00:00"
     },
     {
       "title": "Head of Marketing & Communications",
@@ -217,105 +343,9 @@
       ],
       "salary": "",
       "posted": "2026-12-17T07:00:08+00:00"
-    },
-    {
-      "title": "SDE II Frontend (Contract)",
-      "company": "Netomi",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-17T06:40:06+00:00"
-    },
-    {
-      "title": "Service Operations Lead",
-      "company": "Valsoft Corporation",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-17T05:40:07+00:00"
-    },
-    {
-      "title": "Senior Software Engineer (UI/UX)",
-      "company": "FinStrat Management",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-      "source": "RemoteOK",
-      "tags": [
-        "design"
-      ],
-      "salary": "",
-      "posted": "2026-12-17T05:20:06+00:00"
-    },
-    {
-      "title": "Senior Frontend Engineer (React",
-      "company": "FinStrat Management",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-17T05:00:08+00:00"
-    },
-    {
-      "title": "Senior Deal Desk Manager",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-17T02:40:07+00:00"
-    },
-    {
-      "title": "Strategic Account Executive, France",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-17T01:20:07+00:00"
-    },
-    {
-      "title": "Strategic Account Executive (Hunter)",
-      "company": "Salsify",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-17T00:40:07+00:00"
-    },
-    {
-      "title": "Agentic Growth & Conversion Specialist (Remote)",
-      "company": "Decile Group",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-17T00:20:33+00:00"
     }
   ],
-  "last_updated": "2026-12-18T23:07:31.596199",
+  "last_updated": "2026-12-19T02:03:31.713381",
   "total": 30,
-  "new": 0
+  "new": 9
 }

@@ -71,6 +71,65 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Senior Accounting Manager",
+      "company": "Lemnis",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-lemnis-1139248",
+      "source": "RemoteOK",
+      "tags": [
+        "finance"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T01:00:07+00:00"
+    },
+    {
+      "title": "Project Coordinator",
+      "company": "VergeSense",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T00:40:07+00:00"
+    },
+    {
+      "title": "Director of M&A Accounting and Integration",
+      "company": "Karman Space & Defense",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-of-ma-accounting-and-integration-karman-space-defense-1139245",
+      "source": "RemoteOK",
+      "tags": [
+        "exec",
+        "accounting",
+        "design",
+        "sys admin",
+        "finance",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T00:00:37+00:00"
+    },
+    {
+      "title": "Advanced Support Lead",
+      "company": "Cloudbeds",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
+      "source": "RemoteOK",
+      "tags": [
+        "technical",
+        "customer support",
+        "dev",
+        "exec",
+        "ops",
+        "engineer",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T00:00:23+00:00"
+    },
+    {
       "title": "Enterprise Account Executive",
       "company": "Zoom",
       "location": "Remote",
@@ -281,57 +340,9 @@
       ],
       "salary": "",
       "posted": "2026-12-18T07:00:09+00:00"
-    },
-    {
-      "title": "Licensing Coordinator (Contractor)",
-      "company": "Duolingo",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T06:20:07+00:00"
-    },
-    {
-      "title": "Senior Manager, AI-Enabled Operations",
-      "company": "Tilt",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T05:00:07+00:00"
-    },
-    {
-      "title": "Solutions Architect - United Kingdom",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T04:40:06+00:00"
-    },
-    {
-      "title": "Commercial Solutions Architect - United Kingdom",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T04:20:06+00:00"
     }
   ],
-  "last_updated": "2026-12-19T23:36:23.157141",
+  "last_updated": "2026-12-20T02:20:06.271456",
   "total": 30,
-  "new": 0
+  "new": 4
 }

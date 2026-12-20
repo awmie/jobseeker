@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Cata Kor Graphic Designer",
+      "company": "CATA KOR",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Code4Ai Python Coding Ai Trainer",
       "company": "CODE4AI",
       "location": "Remote",
@@ -50,13 +57,6 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Seat Geek Senior Ux Designer",
-      "company": "SEAT",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Ignition Inc Msp Mac Help Desk Guru Work From Home",
       "company": "IGNITION INC",
       "location": "Remote",
@@ -69,6 +69,114 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Senior Manager, Global Trade Compliance Advanced Technologies",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-global-trade-compliance-advanced-technologies-nvidia-1139288",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T14:00:10+00:00"
+    },
+    {
+      "title": "RVP of Enterprise Sales",
+      "company": "SailPoint",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-rvp-of-enterprise-sales-sailpoint-1139285",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T13:00:07+00:00"
+    },
+    {
+      "title": "Pre-Sales Legal Engineer - GLLF",
+      "company": "Thomson Reuters",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-pre-sales-legal-engineer-gllf-thomson-reuters-1139284",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T12:40:07+00:00"
+    },
+    {
+      "title": "People & Organisation Development (POD)  Lead",
+      "company": "Unisys",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T12:20:08+00:00"
+    },
+    {
+      "title": "Azure Cloud Engineer I",
+      "company": "Rackspace",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T11:20:07+00:00"
+    },
+    {
+      "title": "Principal Security Engineer \u00e2\u0080\u0093 Threat Detection & Response",
+      "company": "CDW",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T10:40:07+00:00"
+    },
+    {
+      "title": "Onboarding Engineer - MEXICO",
+      "company": "CDW",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T10:20:08+00:00"
+    },
+    {
+      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T10:00:07+00:00"
+    },
+    {
+      "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T09:20:07+00:00"
     },
     {
       "title": "People Operations Lead",
@@ -215,128 +323,9 @@
       ],
       "salary": "",
       "posted": "2026-12-19T02:40:07+00:00"
-    },
-    {
-      "title": "IT & Compliance Operations Lead",
-      "company": "Ethena",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T02:20:08+00:00"
-    },
-    {
-      "title": "Senior Accounting Manager",
-      "company": "Lemnis",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-lemnis-1139248",
-      "source": "RemoteOK",
-      "tags": [
-        "finance"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T01:00:07+00:00"
-    },
-    {
-      "title": "Project Coordinator",
-      "company": "VergeSense",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T00:40:07+00:00"
-    },
-    {
-      "title": "Director of M&A Accounting and Integration",
-      "company": "Karman Space & Defense",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-ma-accounting-and-integration-karman-space-defense-1139245",
-      "source": "RemoteOK",
-      "tags": [
-        "exec",
-        "accounting",
-        "design",
-        "sys admin",
-        "finance",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T00:00:37+00:00"
-    },
-    {
-      "title": "Advanced Support Lead",
-      "company": "Cloudbeds",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
-      "source": "RemoteOK",
-      "tags": [
-        "technical",
-        "customer support",
-        "dev",
-        "exec",
-        "ops",
-        "engineer",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T00:00:23+00:00"
-    },
-    {
-      "title": "Enterprise Account Executive",
-      "company": "Zoom",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T15:20:08+00:00"
-    },
-    {
-      "title": "Sr. Corporate Account Executive (Remote, NZD)",
-      "company": "CrowdStrike",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T14:20:08+00:00"
-    },
-    {
-      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
-      "company": "CrowdStrike",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T14:00:12+00:00"
-    },
-    {
-      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
-      "company": "Motorola Solutions",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-18T13:40:09+00:00"
     }
   ],
-  "last_updated": "2026-12-20T08:27:03.544740",
+  "last_updated": "2026-12-20T14:44:13.594142",
   "total": 30,
-  "new": 12
+  "new": 10
 }

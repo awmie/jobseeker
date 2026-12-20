@@ -1,10 +1,10 @@
 {
   "jobs": [
     {
-      "title": "Cata Kor Graphic Designer",
-      "company": "CATA KOR",
+      "title": "Garden3D Motion Designer",
+      "company": "GARDEN3D",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
+      "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,30 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Global Business Process Outsourcing (BPO) Program Manager",
+      "company": "Zoom",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-global-business-process-outsourcing-bpo-program-manager-zoom-1139293",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T15:40:07+00:00"
+    },
+    {
+      "title": "Senior Retail and CPG Account Manager",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-19T15:00:08+00:00"
     },
     {
       "title": "Senior Manager, Global Trade Compliance Advanced Technologies",
@@ -299,33 +323,9 @@
       ],
       "salary": "",
       "posted": "2026-12-19T03:20:07+00:00"
-    },
-    {
-      "title": "Lifecycle Value Manager, Metca",
-      "company": "Everpure",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T03:00:07+00:00"
-    },
-    {
-      "title": "AMER: Senior Analyst Relations Manager",
-      "company": "Algolia",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-amer-senior-analyst-relations-manager-algolia-1139253",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T02:40:07+00:00"
     }
   ],
-  "last_updated": "2026-12-20T14:44:13.594142",
+  "last_updated": "2026-12-20T18:53:42.683776",
   "total": 30,
-  "new": 10
+  "new": 3
 }

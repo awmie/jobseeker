@@ -71,6 +71,54 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Engineering Manager - Performance & Reliability",
+      "company": "Feedzai",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T01:00:12+00:00"
+    },
+    {
+      "title": "Deal Desk Senior Manager",
+      "company": "Airtable",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T00:40:07+00:00"
+    },
+    {
+      "title": "Senior Engineering Manager, GitLab Delivery",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T00:20:06+00:00"
+    },
+    {
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T00:00:08+00:00"
+    },
+    {
       "title": "Global Business Process Outsourcing (BPO) Program Manager",
       "company": "Zoom",
       "location": "Remote",
@@ -275,57 +323,9 @@
       ],
       "salary": "",
       "posted": "2026-12-19T06:00:08+00:00"
-    },
-    {
-      "title": "Enterprise Account Executive - United Kingdom",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T04:20:06+00:00"
-    },
-    {
-      "title": "Strategic Account Executive - United Kingdom",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-united-kingdom-clickhouse-1139257",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T04:00:07+00:00"
-    },
-    {
-      "title": "Enterprise Account Executive - Netherlands",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-netherlands-clickhouse-1139256",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T03:40:07+00:00"
-    },
-    {
-      "title": "Senior Business Engineer - Ads",
-      "company": "Reddit",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T03:20:07+00:00"
     }
   ],
-  "last_updated": "2026-12-20T22:02:37.145780",
+  "last_updated": "2026-12-21T01:08:45.870286",
   "total": 30,
-  "new": 0
+  "new": 4
 }

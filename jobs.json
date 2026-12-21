@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Thomson Reuters Senior Ai Solutions Architect Noetica",
+      "company": "THOMSON",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-senior-ai-solutions-architect-noetica",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Garden3D Motion Designer",
       "company": "GARDEN3D",
       "location": "Remote",
@@ -26,13 +33,6 @@
       "company": "EXPENSIFY",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Hi Rasmus Senior Product Manager Integrations",
-      "company": "HI",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,134 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Senior Account Manager",
+      "company": "RevX",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342",
+      "source": "RemoteOK",
+      "tags": [
+        "exec",
+        "design",
+        "marketing",
+        "mobile",
+        "senior",
+        "sales",
+        "engineer",
+        "ads",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T16:00:29+00:00"
+    },
+    {
+      "title": "Senior Product Manager - Financials",
+      "company": "Buildertrend",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T15:40:08+00:00"
+    },
+    {
+      "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
+      "company": "Syneos Health",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-cmc-product-lead-regulatory-consultant-in-argentina-syneos-health-1139339",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T15:00:08+00:00"
+    },
+    {
+      "title": "Recruiter",
+      "company": "BrowserStack",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-recruiter-browserstack-1139338",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T14:40:08+00:00"
+    },
+    {
+      "title": "Customer Engineering Manager",
+      "company": "BrowserStack",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T14:20:08+00:00"
+    },
+    {
+      "title": "Staff Engineer / Tech Lead- HazardHub",
+      "company": "Guidewire",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T14:00:08+00:00"
+    },
+    {
+      "title": "Senior Manager, Product Design - AI",
+      "company": "Buildertrend",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T12:40:09+00:00"
+    },
+    {
+      "title": "Nexthink Experience Delivery Lead",
+      "company": "Unisys",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T10:40:08+00:00"
+    },
+    {
+      "title": "Sr. Manager, Transformation",
+      "company": "CDW",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T08:20:08+00:00"
+    },
+    {
+      "title": "Associate Director, Systems and Process Excellence",
+      "company": "Gilead",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-director-systems-and-process-excellence-gilead-1139317",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "salary": "",
+      "posted": "2026-12-20T07:40:08+00:00"
     },
     {
       "title": "Senior Counsel II \u00e2\u0080\u0093 Development Legal Business Partner",
@@ -189,129 +317,9 @@
       ],
       "salary": "",
       "posted": "2026-12-20T01:00:12+00:00"
-    },
-    {
-      "title": "Deal Desk Senior Manager",
-      "company": "Airtable",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T00:40:07+00:00"
-    },
-    {
-      "title": "Senior Engineering Manager, GitLab Delivery",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T00:20:06+00:00"
-    },
-    {
-      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T00:00:08+00:00"
-    },
-    {
-      "title": "Global Business Process Outsourcing (BPO) Program Manager",
-      "company": "Zoom",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-global-business-process-outsourcing-bpo-program-manager-zoom-1139293",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T15:40:07+00:00"
-    },
-    {
-      "title": "Senior Retail and CPG Account Manager",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T15:00:08+00:00"
-    },
-    {
-      "title": "Senior Manager, Global Trade Compliance Advanced Technologies",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-global-trade-compliance-advanced-technologies-nvidia-1139288",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T14:00:10+00:00"
-    },
-    {
-      "title": "RVP of Enterprise Sales",
-      "company": "SailPoint",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-rvp-of-enterprise-sales-sailpoint-1139285",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T13:00:07+00:00"
-    },
-    {
-      "title": "Pre-Sales Legal Engineer - GLLF",
-      "company": "Thomson Reuters",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-pre-sales-legal-engineer-gllf-thomson-reuters-1139284",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T12:40:07+00:00"
-    },
-    {
-      "title": "People & Organisation Development (POD)  Lead",
-      "company": "Unisys",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T12:20:08+00:00"
-    },
-    {
-      "title": "Azure Cloud Engineer I",
-      "company": "Rackspace",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-19T11:20:07+00:00"
     }
   ],
-  "last_updated": "2026-12-21T07:13:19.699318",
+  "last_updated": "2026-12-21T16:54:23.064804",
   "total": 30,
-  "new": 9
+  "new": 11
 }

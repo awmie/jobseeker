@@ -1,10 +1,17 @@
 {
   "jobs": [
     {
-      "title": "Oscar Health Manager Insurance Product Strategy Innovation",
-      "company": "OSCAR",
+      "title": "Gitlab Staff Product Manager Authentication",
+      "company": "GITLAB",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/oscar-health-manager-insurance-product-strategy-innovation",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Networktigers Inc Senior Php Developer Ai Assisted Part Time Contract",
+      "company": "NETWORKTIGERS INC",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
       "source": "WeWorkRemotely"
     },
     {
@@ -43,13 +50,6 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Sanctuary Computer Head Of Technology 1",
-      "company": "SANCTUARY",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Acera Remote Market Mentor Training",
       "company": "ACERA",
       "location": "Remote",
@@ -69,6 +69,48 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Regional HR Manager",
+      "company": "Act",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-hr-manager-act-1139360",
+      "source": "RemoteOK",
+      "tags": [
+        "hr",
+        "exec",
+        "sys admin",
+        "customer support",
+        "payroll",
+        "mobile",
+        "ops"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T08:00:05+00:00"
+    },
+    {
+      "title": "Sr. Automation QA Engineer",
+      "company": "Thomson Reuters",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T04:40:09+00:00"
+    },
+    {
+      "title": "Cloud Incident Response Sr. Consultant (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T04:20:08+00:00"
     },
     {
       "title": "Sales Product Specialist",
@@ -281,45 +323,9 @@
       ],
       "salary": "",
       "posted": "2026-12-20T12:40:09+00:00"
-    },
-    {
-      "title": "Nexthink Experience Delivery Lead",
-      "company": "Unisys",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T10:40:08+00:00"
-    },
-    {
-      "title": "Sr. Manager, Transformation",
-      "company": "CDW",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T08:20:08+00:00"
-    },
-    {
-      "title": "Associate Director, Systems and Process Excellence",
-      "company": "Gilead",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-director-systems-and-process-excellence-gilead-1139317",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T07:40:08+00:00"
     }
   ],
-  "last_updated": "2026-12-22T04:01:44.050362",
+  "last_updated": "2026-12-22T11:21:26.479905",
   "total": 30,
-  "new": 11
+  "new": 5
 }

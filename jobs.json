@@ -1,10 +1,10 @@
 {
   "jobs": [
     {
-      "title": "Gitlab Staff Product Manager Authentication",
-      "company": "GITLAB",
+      "title": "Nvidia Global Account Manager Developer Relations Google",
+      "company": "NVIDIA",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-global-account-manager-developer-relations-google",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,73 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Frontend Engineer",
+      "company": "Airalo",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T17:40:07+00:00"
+    },
+    {
+      "title": "Incident Response Analyst",
+      "company": "UV Cyber",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T16:20:06+00:00"
+    },
+    {
+      "title": "Loan Coordinator",
+      "company": "Pavago",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-loan-coordinator-pavago-1139364",
+      "source": "RemoteOK",
+      "tags": [
+        "salesforce",
+        "recruiter",
+        "coordinator",
+        "video",
+        "finance",
+        "exec",
+        "ops",
+        "full time"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T16:00:09+00:00"
+    },
+    {
+      "title": "Associate Account Executive",
+      "company": "FireMon",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-account-executive-firemon-1139362",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T14:20:07+00:00"
+    },
+    {
+      "title": "Senior Product Manager, Workforce Management & Staff Competency",
+      "company": "Hi Rasmus",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-21T13:20:09+00:00"
     },
     {
       "title": "Regional HR Manager",
@@ -263,69 +330,9 @@
       ],
       "salary": "",
       "posted": "2026-12-20T15:40:08+00:00"
-    },
-    {
-      "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
-      "company": "Syneos Health",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-cmc-product-lead-regulatory-consultant-in-argentina-syneos-health-1139339",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T15:00:08+00:00"
-    },
-    {
-      "title": "Recruiter",
-      "company": "BrowserStack",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-recruiter-browserstack-1139338",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T14:40:08+00:00"
-    },
-    {
-      "title": "Customer Engineering Manager",
-      "company": "BrowserStack",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T14:20:08+00:00"
-    },
-    {
-      "title": "Staff Engineer / Tech Lead- HazardHub",
-      "company": "Guidewire",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T14:00:08+00:00"
-    },
-    {
-      "title": "Senior Manager, Product Design - AI",
-      "company": "Buildertrend",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-20T12:40:09+00:00"
     }
   ],
-  "last_updated": "2026-12-22T11:21:26.479905",
+  "last_updated": "2026-12-22T18:03:22.364133",
   "total": 30,
-  "new": 5
+  "new": 6
 }

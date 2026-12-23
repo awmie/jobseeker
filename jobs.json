@@ -1,10 +1,10 @@
 {
   "jobs": [
     {
-      "title": "Priority Tax Relief Product Manager Ii",
-      "company": "PRIORITY TAX",
+      "title": "Thomson Reuters Tax Advisory Ai Solutions Specialist",
+      "company": "THOMSON",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii",
+      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,67 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Business Finance Manager",
+      "company": "Lyzr Inc.",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+      "source": "RemoteOK",
+      "tags": [
+        "exec",
+        "design",
+        "saas",
+        "infosec",
+        "full stack",
+        "customer support",
+        "marketing",
+        "finance",
+        "c",
+        "cloud",
+        "excel",
+        "recruiter",
+        "full time",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T08:00:40+00:00"
+    },
+    {
+      "title": "Principal Product Manager, AI Systems (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T04:20:08+00:00"
+    },
+    {
+      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T04:00:09+00:00"
+    },
+    {
+      "title": "Senior Software Platform Safety Architect - Autonomous Vehicles",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T03:40:08+00:00"
     },
     {
       "title": "Senior Product Manager, Ads Ranking",
@@ -291,57 +352,9 @@
       ],
       "salary": "",
       "posted": "2026-12-21T21:40:07+00:00"
-    },
-    {
-      "title": "Quality Engineer II",
-      "company": "AllTrails",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-21T21:20:16+00:00"
-    },
-    {
-      "title": "Software Delivery Manager",
-      "company": "Think Ahead",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-21T21:00:07+00:00"
-    },
-    {
-      "title": "Associate Client Manager",
-      "company": "NielsenIQ",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-21T20:40:07+00:00"
-    },
-    {
-      "title": "GTM Data Lead",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "source": "RemoteOK",
-      "tags": [
-        "finance"
-      ],
-      "salary": "",
-      "posted": "2026-12-21T20:20:07+00:00"
     }
   ],
-  "last_updated": "2026-12-23T03:09:01.304880",
+  "last_updated": "2026-12-23T09:53:01.781538",
   "total": 30,
-  "new": 13
+  "new": 5
 }

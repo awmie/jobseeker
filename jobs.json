@@ -1,10 +1,10 @@
 {
   "jobs": [
     {
-      "title": "Thomson Reuters Tax Advisory Ai Solutions Specialist",
-      "company": "THOMSON",
+      "title": "Snowflake Principal Program Manager Migrations",
+      "company": "SNOWFLAKE",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist",
+      "url": "https://weworkremotely.com/remote-jobs/snowflake-principal-program-manager-migrations",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,42 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Paid Search Associate Planner",
+      "company": "EVERSANA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-paid-search-associate-planner-eversana-1139416",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T16:40:20+00:00"
+    },
+    {
+      "title": "Senior Project Manager",
+      "company": "Think Ahead",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-think-ahead-1139415",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T16:20:22+00:00"
+    },
+    {
+      "title": "Solutions Architect - Israel",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-israel-clickhouse-1139413",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-22T15:40:21+00:00"
     },
     {
       "title": "Business Finance Manager",
@@ -316,45 +352,9 @@
       ],
       "salary": "",
       "posted": "2026-12-21T22:40:07+00:00"
-    },
-    {
-      "title": "AWS Developer (Remote Opportunity)",
-      "company": "Mind Computing",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-21T22:20:07+00:00"
-    },
-    {
-      "title": "Pega Developer  (Remote Opportunity)",
-      "company": "Mind Computing",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-21T22:00:07+00:00"
-    },
-    {
-      "title": "Principal Analyst, Actuarial Services",
-      "company": "Reveleer",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-21T21:40:07+00:00"
     }
   ],
-  "last_updated": "2026-12-23T09:53:01.781538",
+  "last_updated": "2026-12-23T16:57:11.680282",
   "total": 30,
-  "new": 5
+  "new": 4
 }

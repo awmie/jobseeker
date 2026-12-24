@@ -57,6 +57,13 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Okta Staff Software Engineer Ts Sci",
+      "company": "OKTA",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Ignition Inc Msp Mac Help Desk Guru Work From Home",
       "company": "IGNITION INC",
       "location": "Remote",
@@ -64,11 +71,100 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Cambridge Information Group Inc Front End Developer",
-      "company": "CAMBRIDGE",
+      "title": "System Software Integration and CI Engineer",
+      "company": "NVIDIA",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T06:00:22+00:00"
+    },
+    {
+      "title": "Senior Contract Lifecycle Management Administrator",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T05:20:22+00:00"
+    },
+    {
+      "title": "VP, AI Safety",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T05:00:22+00:00"
+    },
+    {
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T04:40:22+00:00"
+    },
+    {
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Vultr",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T04:00:21+00:00"
+    },
+    {
+      "title": "Principal Software Engineer Cloud Networking",
+      "company": "Vultr",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T03:40:21+00:00"
+    },
+    {
+      "title": "Fraud Ops Analyst",
+      "company": "Sardine",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T03:20:20+00:00"
+    },
+    {
+      "title": "Senior Staff Software Engineer (R14418)",
+      "company": "Oportun",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T02:40:22+00:00"
     },
     {
       "title": "New Business Account Executive - West",
@@ -216,105 +312,9 @@
       ],
       "salary": "",
       "posted": "2026-12-22T21:00:21+00:00"
-    },
-    {
-      "title": "GCP Cloud Administrator",
-      "company": "Rackspace",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T20:40:21+00:00"
-    },
-    {
-      "title": "Job Profile Name Dir Transition Mgmt",
-      "company": "Unisys",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-job-profile-name-dir-transition-mgmt-unisys-1139426",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T19:40:20+00:00"
-    },
-    {
-      "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
-      "company": "Red Hat",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T19:00:21+00:00"
-    },
-    {
-      "title": "Talent Acquisition Specialist (Fixed term contract 12 months) - Based in Germany",
-      "company": "Syneos Health",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-talent-acquisition-specialist-fixed-term-contract-12-months-based-in-germany-syneos-health-1139423",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T18:40:21+00:00"
-    },
-    {
-      "title": "Associate Creative Director, Market Access",
-      "company": "EVERSANA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-creative-director-market-access-eversana-1139422",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T18:20:20+00:00"
-    },
-    {
-      "title": "Manager, AI Implementation (Firm Library & Integrations)",
-      "company": "Thomson Reuters",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T18:00:21+00:00"
-    },
-    {
-      "title": "Tech Solutions Specialist",
-      "company": "eBay",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-tech-solutions-specialist-ebay-1139418",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T17:20:21+00:00"
-    },
-    {
-      "title": "Paid Search Associate Planner",
-      "company": "EVERSANA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-paid-search-associate-planner-eversana-1139416",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T16:40:20+00:00"
     }
   ],
-  "last_updated": "2026-12-24T01:59:34.210912",
+  "last_updated": "2026-12-24T08:39:55.089994",
   "total": 30,
-  "new": 10
+  "new": 9
 }

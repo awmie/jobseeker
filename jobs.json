@@ -1,10 +1,10 @@
 {
   "jobs": [
     {
-      "title": "Cdw Client Executive Phoenix Az",
-      "company": "CDW",
+      "title": "Clickhouse Senior Manager Solution Architecture Semea And Israel",
+      "company": "CLICKHOUSE",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-manager-solution-architecture-semea-and-israel",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,54 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Corporate Account Executive",
+      "company": "Red Hat",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-red-hat-1139464",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T15:40:21+00:00"
+    },
+    {
+      "title": "Head of CX Sales, APAC",
+      "company": "Zoom",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-cx-sales-apac-zoom-1139462",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T15:00:22+00:00"
+    },
+    {
+      "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
+      "company": "Syneos Health",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T14:40:21+00:00"
+    },
+    {
+      "title": "Coordinator - Casino Lifecycle, CRM",
+      "company": "Hard Rock Digital",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-coordinator-casino-lifecycle-crm-hard-rock-digital-1139459",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T12:40:21+00:00"
     },
     {
       "title": "System Software Integration and CI Engineer",
@@ -215,18 +263,6 @@
       "posted": "2026-12-23T00:20:20+00:00"
     },
     {
-      "title": "Senior Data Scientist, Marketing Analytics (copy)",
-      "company": "TTEC Digital",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T00:00:22+00:00"
-    },
-    {
       "title": "Solutions Engineer Management (India, Bangalore, Remote)",
       "company": "Broadcom",
       "location": "Remote",
@@ -276,45 +312,9 @@
       ],
       "salary": "",
       "posted": "2026-12-22T22:00:21+00:00"
-    },
-    {
-      "title": "Renewal Specialist - North America",
-      "company": "Graylog",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-north-america-graylog-1139432",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T21:40:21+00:00"
-    },
-    {
-      "title": "Audit/Accounting AI Solutions Specialist",
-      "company": "Thomson Reuters",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
-      "source": "RemoteOK",
-      "tags": [
-        "finance"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T21:20:21+00:00"
-    },
-    {
-      "title": "Monitoring Engineer",
-      "company": "Unisys",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-22T21:00:21+00:00"
     }
   ],
-  "last_updated": "2026-12-24T08:39:55.089994",
+  "last_updated": "2026-12-24T15:55:44.734150",
   "total": 30,
-  "new": 9
+  "new": 5
 }

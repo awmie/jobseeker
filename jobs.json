@@ -71,6 +71,66 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Creative Director",
+      "company": "Lattice",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T01:00:21+00:00"
+    },
+    {
+      "title": "Senior Security Engineer",
+      "company": "Think Ahead",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T00:20:20+00:00"
+    },
+    {
+      "title": "Solution Architect - US",
+      "company": "Stardog",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T00:00:28+00:00"
+    },
+    {
+      "title": "Order Management Specialist",
+      "company": "CDW",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-order-management-specialist-cdw-1139487",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T22:20:21+00:00"
+    },
+    {
+      "title": "Senior Linux Security Engineer",
+      "company": "eBay",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-23T21:20:21+00:00"
+    },
+    {
       "title": "Senior Employee Relations Partner",
       "company": "Guidewire",
       "location": "Remote",
@@ -265,80 +325,9 @@
       ],
       "salary": "",
       "posted": "2026-12-23T16:00:22+00:00"
-    },
-    {
-      "title": "Information Technology Services Support Specialist",
-      "company": "PetVet Care Centers",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
-      "source": "RemoteOK",
-      "tags": [
-        "hr",
-        "sys admin",
-        "infosec",
-        "education",
-        "technical",
-        "customer support",
-        "dev",
-        "microsoft",
-        "exec",
-        "content writing",
-        "ops",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T16:00:15+00:00"
-    },
-    {
-      "title": "Corporate Account Executive",
-      "company": "Red Hat",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-red-hat-1139464",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T15:40:21+00:00"
-    },
-    {
-      "title": "Head of CX Sales, APAC",
-      "company": "Zoom",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-head-of-cx-sales-apac-zoom-1139462",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T15:00:22+00:00"
-    },
-    {
-      "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
-      "company": "Syneos Health",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T14:40:21+00:00"
-    },
-    {
-      "title": "Coordinator - Casino Lifecycle, CRM",
-      "company": "Hard Rock Digital",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-coordinator-casino-lifecycle-crm-hard-rock-digital-1139459",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T12:40:21+00:00"
     }
   ],
-  "last_updated": "2026-12-24T21:00:46.548476",
+  "last_updated": "2026-12-25T01:12:57.253762",
   "total": 30,
-  "new": 16
+  "new": 5
 }

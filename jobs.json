@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Tailscale Head Of Communications",
+      "company": "TAILSCALE",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-head-of-communications",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Cdw Client Executive Phoenix Az",
       "company": "CDW",
       "location": "Remote",
@@ -26,13 +33,6 @@
       "company": "CODE4AI",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Grouse Software Labs Inc Part Time Growth Marketing Manager 4",
-      "company": "GROUSE",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,18 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Director, Account Management - Digital Partnerships & Fintech",
+      "company": "Mastercard",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T16:00:22+00:00"
     },
     {
       "title": "Principal Biostatistician - Biomarker - Anywhere in Europe",
@@ -297,21 +309,9 @@
       ],
       "salary": "",
       "posted": "2026-12-24T01:20:20+00:00"
-    },
-    {
-      "title": "Creative Director",
-      "company": "Lattice",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T01:00:21+00:00"
     }
   ],
-  "last_updated": "2026-12-25T15:12:56.392353",
+  "last_updated": "2026-12-25T20:34:51.727176",
   "total": 30,
-  "new": 6
+  "new": 1
 }

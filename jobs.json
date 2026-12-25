@@ -71,6 +71,78 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Principal Biostatistician - Biomarker - Anywhere in Europe",
+      "company": "Syneos Health",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T14:40:21+00:00"
+    },
+    {
+      "title": "Director - Sportsbook CRM",
+      "company": "Hard Rock Digital",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T13:20:21+00:00"
+    },
+    {
+      "title": "Manager - Conversion Rate Optimization",
+      "company": "Hard Rock Digital",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-conversion-rate-optimization-hard-rock-digital-1139511",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T13:00:21+00:00"
+    },
+    {
+      "title": "Manager - Casino Brand Marketing",
+      "company": "Hard Rock Digital",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
+      "source": "RemoteOK",
+      "tags": [
+        "marketing"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T12:40:20+00:00"
+    },
+    {
+      "title": "Program Manager, Shop Builder",
+      "company": "Xsolla",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-program-manager-shop-builder-xsolla-1139509",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T10:40:20+00:00"
+    },
+    {
+      "title": "AI/ML Engineer",
+      "company": "Solvative",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-24T08:20:20+00:00"
+    },
+    {
       "title": "CUDA Python Technical Product Manager",
       "company": "NVIDIA",
       "location": "Remote",
@@ -237,81 +309,9 @@
       ],
       "salary": "",
       "posted": "2026-12-24T01:00:21+00:00"
-    },
-    {
-      "title": "Senior Security Engineer",
-      "company": "Think Ahead",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T00:20:20+00:00"
-    },
-    {
-      "title": "Solution Architect - US",
-      "company": "Stardog",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T00:00:28+00:00"
-    },
-    {
-      "title": "Order Management Specialist",
-      "company": "CDW",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-order-management-specialist-cdw-1139487",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T22:20:21+00:00"
-    },
-    {
-      "title": "Senior Linux Security Engineer",
-      "company": "eBay",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T21:20:21+00:00"
-    },
-    {
-      "title": "Senior Employee Relations Partner",
-      "company": "Guidewire",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T21:00:21+00:00"
-    },
-    {
-      "title": "IBM z/OS Systems Administrator",
-      "company": "Unisys",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-23T20:40:21+00:00"
     }
   ],
-  "last_updated": "2026-12-25T07:41:32.864817",
+  "last_updated": "2026-12-25T15:12:56.392353",
   "total": 30,
-  "new": 13
+  "new": 6
 }

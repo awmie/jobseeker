@@ -36,17 +36,17 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Expensify Customer Success Manager",
-      "company": "EXPENSIFY",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Collaboration Ai Senior Software Engineer 1",
       "company": "COLLABORATION AI",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Nogigiddy Entry Level Account Manager 4",
+      "company": "NOGIGIDDY",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,18 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "New Business Account Executive - DACH",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-dach-gitlab-1139520",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-25T00:20:20+00:00"
     },
     {
       "title": "Director, Account Management - Digital Partnerships & Fintech",
@@ -297,21 +309,9 @@
       ],
       "salary": "",
       "posted": "2026-12-24T02:00:21+00:00"
-    },
-    {
-      "title": "Head of Product Marketing",
-      "company": "Lattice",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T01:20:20+00:00"
     }
   ],
-  "last_updated": "2026-12-25T20:34:51.727176",
+  "last_updated": "2026-12-26T00:31:05.995821",
   "total": 30,
   "new": 1
 }

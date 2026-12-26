@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Ignition Inc Msp Mac Help Desk Guru Work From Home",
+      "company": "IGNITION INC",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Tailscale Head Of Communications",
       "company": "TAILSCALE",
       "location": "Remote",
@@ -64,11 +71,64 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Ignition Inc Msp Mac Help Desk Guru Work From Home",
-      "company": "IGNITION INC",
+      "title": "Platform Professional Services Architect (Remote, MEX)",
+      "company": "CrowdStrike",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-25T02:40:23+00:00"
+    },
+    {
+      "title": "Subcontractor Manager - Incident Response Services (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-25T02:00:23+00:00"
+    },
+    {
+      "title": "Senior Product Strategist (Freelance | Mat Leave)",
+      "company": "Current",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-25T01:20:21+00:00"
+    },
+    {
+      "title": "Senior Revenue Analytics Analyst",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-25T01:00:21+00:00"
+    },
+    {
+      "title": "Engineering Manager, Trigger and Catalogue",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-25T00:40:20+00:00"
     },
     {
       "title": "New Business Account Executive - DACH",
@@ -249,69 +309,9 @@
       ],
       "salary": "",
       "posted": "2026-12-24T04:00:21+00:00"
-    },
-    {
-      "title": "Outdoor Data Operations Contractor",
-      "company": "AllTrails",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T03:40:21+00:00"
-    },
-    {
-      "title": "Senior Customer Reliability Engineer",
-      "company": "Vultr",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T03:20:21+00:00"
-    },
-    {
-      "title": "Resident Network Engineer",
-      "company": "Vultr",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T03:00:21+00:00"
-    },
-    {
-      "title": "Senior Account Executive",
-      "company": "Mixpanel",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-mixpanel-1139495",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T02:20:21+00:00"
-    },
-    {
-      "title": "Account Executive",
-      "company": "Mixpanel",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-mixpanel-1139494",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T02:00:21+00:00"
     }
   ],
-  "last_updated": "2026-12-26T00:31:05.995821",
+  "last_updated": "2026-12-26T06:32:39.878782",
   "total": 30,
-  "new": 1
+  "new": 5
 }

@@ -71,6 +71,30 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Program Manager, Customer Data & AI Enablement",
+      "company": "Thomson Reuters",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-25T15:00:22+00:00"
+    },
+    {
+      "title": "CDA II",
+      "company": "Syneos Health",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-25T14:40:21+00:00"
+    },
+    {
       "title": "Platform Professional Services Architect (Remote, MEX)",
       "company": "CrowdStrike",
       "location": "Remote",
@@ -285,33 +309,9 @@
       ],
       "salary": "",
       "posted": "2026-12-24T04:40:22+00:00"
-    },
-    {
-      "title": "Order Operations Analyst",
-      "company": "Juniper Square",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T04:20:21+00:00"
-    },
-    {
-      "title": "Customer Reliability Engineer",
-      "company": "Vultr",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T04:00:21+00:00"
     }
   ],
-  "last_updated": "2026-12-26T13:39:08.483358",
+  "last_updated": "2026-12-26T18:23:45.169178",
   "total": 30,
-  "new": 0
+  "new": 2
 }

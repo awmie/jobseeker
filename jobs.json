@@ -1,6 +1,88 @@
 {
   "jobs": [
     {
+      "title": "Ignition Inc Msp Mac Help Desk Guru Work From Home",
+      "company": "IGNITION INC",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Tailscale Head Of Communications",
+      "company": "TAILSCALE",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-head-of-communications",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Cdw Client Executive Phoenix Az",
+      "company": "CDW",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Lemon Io Senior React Full Stack Developer 9",
+      "company": "LEMON IO",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Garden3D Motion Designer",
+      "company": "GARDEN3D",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Code4Ai Python Coding Ai Trainer",
+      "company": "CODE4AI",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Collaboration Ai Senior Software Engineer 1",
+      "company": "COLLABORATION AI",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Nogigiddy Entry Level Account Manager 4",
+      "company": "NOGIGIDDY",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Acera Remote Market Mentor Training",
+      "company": "ACERA",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Okta Staff Software Engineer Ts Sci",
+      "company": "OKTA",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Director, Federal PPS & Partner Delivery (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-26T01:40:21+00:00"
+    },
+    {
       "title": "Professional Services Associate Project Manager (Remote)",
       "company": "CrowdStrike",
       "location": "Remote",
@@ -249,21 +331,9 @@
       ],
       "salary": "",
       "posted": "2026-12-24T10:40:20+00:00"
-    },
-    {
-      "title": "AI/ML Engineer",
-      "company": "Solvative",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T08:20:20+00:00"
     }
   ],
-  "last_updated": "2026-12-27T01:31:47.218430",
-  "total": 20,
-  "new": 5
+  "last_updated": "2026-12-27T07:42:36.969798",
+  "total": 30,
+  "new": 1
 }

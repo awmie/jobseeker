@@ -1,74 +1,86 @@
 {
   "jobs": [
     {
-      "title": "Ignition Inc Msp Mac Help Desk Guru Work From Home",
-      "company": "IGNITION INC",
+      "title": "Professional Services Associate Project Manager (Remote)",
+      "company": "CrowdStrike",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-26T01:20:21+00:00"
     },
     {
-      "title": "Tailscale Head Of Communications",
-      "company": "TAILSCALE",
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "company": "CrowdStrike",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-head-of-communications",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-26T01:00:22+00:00"
     },
     {
-      "title": "Cdw Client Executive Phoenix Az",
-      "company": "CDW",
+      "title": "Senior Marketing Orchestration Manager",
+      "company": "Ping Identity",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-26T00:40:20+00:00"
     },
     {
-      "title": "Lemon Io Senior React Full Stack Developer 9",
-      "company": "LEMON IO",
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "company": "Oportun",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "salary": "",
+      "posted": "2026-12-26T00:00:21+00:00"
     },
     {
-      "title": "Garden3D Motion Designer",
-      "company": "GARDEN3D",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Code4Ai Python Coding Ai Trainer",
-      "company": "CODE4AI",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Collaboration Ai Senior Software Engineer 1",
-      "company": "COLLABORATION AI",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Nogigiddy Entry Level Account Manager 4",
-      "company": "NOGIGIDDY",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Acera Remote Market Mentor Training",
-      "company": "ACERA",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Okta Staff Software Engineer Ts Sci",
-      "company": "OKTA",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci",
-      "source": "WeWorkRemotely"
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "source": "RemoteOK",
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end",
+        "infosec",
+        "docker",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "quality assurance",
+        "finance",
+        "java",
+        "postgres",
+        "typescript",
+        "api",
+        "ops",
+        "sys admin",
+        "medical",
+        "engineer",
+        "backend",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-26T00:00:04+00:00"
     },
     {
       "title": "Program Manager, Customer Data & AI Enablement",
@@ -249,69 +261,9 @@
       ],
       "salary": "",
       "posted": "2026-12-24T08:20:20+00:00"
-    },
-    {
-      "title": "CUDA Python Technical Product Manager",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T06:20:22+00:00"
-    },
-    {
-      "title": "Senior Incident Response Technical Program Manager",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T06:00:22+00:00"
-    },
-    {
-      "title": "Associate General Counsel, Global Trade",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-general-counsel-global-trade-nvidia-1139505",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T05:40:21+00:00"
-    },
-    {
-      "title": "Security Advisor II, Falcon Complete (Remote)",
-      "company": "CrowdStrike",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T05:20:21+00:00"
-    },
-    {
-      "title": "Sr. Intel Public Relations Specialist (Remote)",
-      "company": "CrowdStrike",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T04:40:22+00:00"
     }
   ],
-  "last_updated": "2026-12-26T22:12:40.891209",
-  "total": 30,
-  "new": 0
+  "last_updated": "2026-12-27T01:31:47.218430",
+  "total": 20,
+  "new": 5
 }

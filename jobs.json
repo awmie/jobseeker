@@ -71,6 +71,28 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Content Orchestrator",
+      "company": "Mission Inbox",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+      "source": "RemoteOK",
+      "tags": [
+        "design",
+        "saas",
+        "customer support",
+        "marketing",
+        "speech",
+        "video",
+        "exec",
+        "content writing",
+        "sales",
+        "full time",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-27T00:00:09+00:00"
+    },
+    {
       "title": "Director, Federal PPS & Partner Delivery (Remote)",
       "company": "CrowdStrike",
       "location": "Remote",
@@ -319,21 +341,9 @@
       ],
       "salary": "",
       "posted": "2026-12-24T12:40:20+00:00"
-    },
-    {
-      "title": "Program Manager, Shop Builder",
-      "company": "Xsolla",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-program-manager-shop-builder-xsolla-1139509",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T10:40:20+00:00"
     }
   ],
-  "last_updated": "2026-12-27T22:54:37.471503",
+  "last_updated": "2026-12-28T02:37:01.461911",
   "total": 30,
-  "new": 0
+  "new": 1
 }

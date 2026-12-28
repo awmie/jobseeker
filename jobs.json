@@ -1,24 +1,31 @@
 {
   "jobs": [
     {
+      "title": "Crowdstrike Sr Data Governance Product Manager Remote",
+      "company": "CROWDSTRIKE SR",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Native Camp Online English Teacher 37",
+      "company": "NATIVE",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Serpnames Com Marketing Partner Facebook Google Ads",
+      "company": "SERPNAMES COM",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Ignition Inc Msp Mac Help Desk Guru Work From Home",
       "company": "IGNITION INC",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Tailscale Head Of Communications",
-      "company": "TAILSCALE",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-head-of-communications",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Cdw Client Executive Phoenix Az",
-      "company": "CDW",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az",
       "source": "WeWorkRemotely"
     },
     {
@@ -33,13 +40,6 @@
       "company": "LEMON IO",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Code4Ai Python Coding Ai Trainer",
-      "company": "CODE4AI",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
       "source": "WeWorkRemotely"
     },
     {
@@ -343,7 +343,7 @@
       "posted": "2026-12-24T12:40:20+00:00"
     }
   ],
-  "last_updated": "2026-12-28T10:21:09.709757",
+  "last_updated": "2026-12-28T20:55:49.380311",
   "total": 30,
-  "new": 0
+  "new": 2
 }

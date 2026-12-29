@@ -71,6 +71,18 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Senior Network Success Manager",
+      "company": "Salsify",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T10:20:22+00:00"
+    },
+    {
       "title": "Content Orchestrator",
       "company": "Mission Inbox",
       "location": "Remote",
@@ -329,21 +341,9 @@
       ],
       "salary": "",
       "posted": "2026-12-24T13:00:21+00:00"
-    },
-    {
-      "title": "Manager - Casino Brand Marketing",
-      "company": "Hard Rock Digital",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T12:40:20+00:00"
     }
   ],
-  "last_updated": "2026-12-29T03:28:36.044707",
+  "last_updated": "2026-12-29T11:30:34.471802",
   "total": 30,
-  "new": 0
+  "new": 1
 }

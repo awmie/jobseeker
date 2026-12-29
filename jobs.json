@@ -1,17 +1,24 @@
 {
   "jobs": [
     {
-      "title": "Crowdstrike Sr Data Governance Product Manager Remote",
-      "company": "CROWDSTRIKE SR",
+      "title": "Nvidia Senior System Software Engineer",
+      "company": "NVIDIA",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer",
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Native Camp Online English Teacher 37",
-      "company": "NATIVE",
+      "title": "Toptal Enterprise Sales Development Representative",
+      "company": "TOPTAL",
       "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37",
+      "url": "https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Seat Geek Senior Ux Designer",
+      "company": "SEAT",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer",
       "source": "WeWorkRemotely"
     },
     {
@@ -26,13 +33,6 @@
       "company": "IGNITION INC",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Awe Inspired Full Time Video Editor Remote Overseas",
-      "company": "AWE",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,90 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Cloud Services Software Engineer",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T19:00:18+00:00"
+    },
+    {
+      "title": "Senior HPC Networking Engineer",
+      "company": "Mirantis",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T15:40:17+00:00"
+    },
+    {
+      "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+      "company": "Zscaler",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T15:30:56+00:00"
+    },
+    {
+      "title": "Customer Experience Manager",
+      "company": "Protective Life",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T15:20:15+00:00"
+    },
+    {
+      "title": "Senior Manager of Public Sector, Professional Services",
+      "company": "GitLab",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-public-sector-professional-services-gitlab-1139545",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T14:40:15+00:00"
+    },
+    {
+      "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "company": "PDI Technologies",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T12:40:21+00:00"
+    },
+    {
+      "title": "Senior Technical Support Representative",
+      "company": "Entrata",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-representative-entrata-1139540",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T12:20:19+00:00"
     },
     {
       "title": "Senior Network Success Manager",
@@ -257,93 +341,9 @@
       ],
       "salary": "",
       "posted": "2026-12-25T01:20:21+00:00"
-    },
-    {
-      "title": "Senior Revenue Analytics Analyst",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-25T01:00:21+00:00"
-    },
-    {
-      "title": "Engineering Manager, Trigger and Catalogue",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-25T00:40:20+00:00"
-    },
-    {
-      "title": "New Business Account Executive - DACH",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-dach-gitlab-1139520",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "salary": "",
-      "posted": "2026-12-25T00:20:20+00:00"
-    },
-    {
-      "title": "Director, Account Management - Digital Partnerships & Fintech",
-      "company": "Mastercard",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T16:00:22+00:00"
-    },
-    {
-      "title": "Principal Biostatistician - Biomarker - Anywhere in Europe",
-      "company": "Syneos Health",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T14:40:21+00:00"
-    },
-    {
-      "title": "Director - Sportsbook CRM",
-      "company": "Hard Rock Digital",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T13:20:21+00:00"
-    },
-    {
-      "title": "Manager - Conversion Rate Optimization",
-      "company": "Hard Rock Digital",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-conversion-rate-optimization-hard-rock-digital-1139511",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-24T13:00:21+00:00"
     }
   ],
-  "last_updated": "2026-12-29T11:30:34.471802",
+  "last_updated": "2026-12-29T19:01:30.646003",
   "total": 30,
-  "new": 1
+  "new": 8
 }

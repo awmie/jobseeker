@@ -22,6 +22,13 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Storetasker Senior Shopify Developer Remote Flexible 3",
+      "company": "STORETASKER",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Serpnames Com Marketing Partner Facebook Google Ads",
       "company": "SERPNAMES COM",
       "location": "Remote",
@@ -33,13 +40,6 @@
       "company": "IGNITION INC",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Lemon Io Senior React Full Stack Developer 9",
-      "company": "LEMON IO",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,18 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Specialist Adoption Architect",
+      "company": "Red Hat",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-28T19:40:15+00:00"
     },
     {
       "title": "Cloud Services Software Engineer",
@@ -329,21 +341,9 @@
       ],
       "salary": "",
       "posted": "2026-12-25T02:00:23+00:00"
-    },
-    {
-      "title": "Senior Product Strategist (Freelance | Mat Leave)",
-      "company": "Current",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-25T01:20:21+00:00"
     }
   ],
-  "last_updated": "2026-12-29T19:01:30.646003",
+  "last_updated": "2026-12-30T00:23:10.558694",
   "total": 30,
-  "new": 8
+  "new": 1
 }

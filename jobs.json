@@ -1,17 +1,31 @@
 {
   "jobs": [
     {
+      "title": "Proxify Ab Senior Cybersecurity Engineer",
+      "company": "PROXIFY AB",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Proxify Ab Senior Backend Developer Python 12",
+      "company": "PROXIFY AB",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Proxify Ab Senior Devops Engineer Azure 11",
+      "company": "PROXIFY AB",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Bybit Eu Product Operations Expert Assets Liquidity",
       "company": "BYBIT EU",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Toptal Enterprise Sales Development Representative",
-      "company": "TOPTAL",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative",
       "source": "WeWorkRemotely"
     },
     {
@@ -36,20 +50,6 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Ignition Inc Msp Mac Help Desk Guru Work From Home",
-      "company": "IGNITION INC",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Collaboration Ai Senior Software Engineer 1",
-      "company": "COLLABORATION AI",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Nogigiddy Entry Level Account Manager 4",
       "company": "NOGIGIDDY",
       "location": "Remote",
@@ -69,6 +69,18 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Accountant- Netsuite",
+      "company": "Uvation",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
+      "source": "RemoteOK",
+      "tags": [
+        "finance"
+      ],
+      "salary": "",
+      "posted": "2026-12-29T10:40:04+00:00"
     },
     {
       "title": "Marketing Analytics Manager",
@@ -307,43 +319,9 @@
       ],
       "salary": "",
       "posted": "2026-12-26T00:00:21+00:00"
-    },
-    {
-      "title": "Full Stack Software Engineer",
-      "company": "SkyCell AG",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-      "source": "RemoteOK",
-      "tags": [
-        "full stack",
-        "dev",
-        "design",
-        "react",
-        "front end",
-        "infosec",
-        "docker",
-        "technical",
-        "customer support",
-        "testing",
-        "marketing",
-        "quality assurance",
-        "finance",
-        "java",
-        "postgres",
-        "typescript",
-        "api",
-        "ops",
-        "sys admin",
-        "medical",
-        "engineer",
-        "backend",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-26T00:00:04+00:00"
     }
   ],
-  "last_updated": "2026-12-30T06:56:46.586084",
+  "last_updated": "2026-12-30T14:54:27.849910",
   "total": 30,
-  "new": 5
+  "new": 4
 }

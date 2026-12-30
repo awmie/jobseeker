@@ -1,6 +1,20 @@
 {
   "jobs": [
     {
+      "title": "Modsquad Basque Euskara English Remote Customer Support Phone Email",
+      "company": "MODSQUAD",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Mind Computing Scrum Master Remote Opportunity",
+      "company": "MIND",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/mind-computing-scrum-master-remote-opportunity",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Proxify Ab Senior Cybersecurity Engineer",
       "company": "PROXIFY AB",
       "location": "Remote",
@@ -19,13 +33,6 @@
       "company": "PROXIFY AB",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Bybit Eu Product Operations Expert Assets Liquidity",
-      "company": "BYBIT EU",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity",
       "source": "WeWorkRemotely"
     },
     {
@@ -50,13 +57,6 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Nogigiddy Entry Level Account Manager 4",
-      "company": "NOGIGIDDY",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Acera Remote Market Mentor Training",
       "company": "ACERA",
       "location": "Remote",
@@ -69,6 +69,112 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Principal Enterprise Strategist - Services Engagement",
+      "company": "CDW",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-29T16:15:03+00:00"
+    },
+    {
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "source": "RemoteOK",
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis",
+        "hr",
+        "sys admin",
+        "infosec",
+        "exec",
+        "technical",
+        "recruiter",
+        "customer support",
+        "marketing",
+        "web dev",
+        "javascript",
+        "typescript",
+        "api",
+        "engineer",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-29T16:01:06+00:00"
+    },
+    {
+      "title": "Staff DevOps Eng",
+      "company": "Ad Hoc",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+      "source": "RemoteOK",
+      "tags": [
+        "design",
+        "ansible",
+        "sys admin",
+        "infosec",
+        "technical",
+        "customer support",
+        "dev",
+        "travel",
+        "devops",
+        "education",
+        "cloud",
+        "exec",
+        "ops",
+        "medical",
+        "recruiter",
+        "engineer",
+        "digital nomad"
+      ],
+      "salary": "",
+      "posted": "2026-12-29T16:00:59+00:00"
+    },
+    {
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-29T16:00:04+00:00"
+    },
+    {
+      "title": "Senior Compliance & Risk Advisor, EMEA",
+      "company": "Fiserv",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-29T15:45:03+00:00"
+    },
+    {
+      "title": "System Software Engineer",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-29T15:15:03+00:00"
     },
     {
       "title": "Accountant- Netsuite",
@@ -237,91 +343,9 @@
       ],
       "salary": "",
       "posted": "2026-12-28T10:20:22+00:00"
-    },
-    {
-      "title": "Content Orchestrator",
-      "company": "Mission Inbox",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
-      "source": "RemoteOK",
-      "tags": [
-        "design",
-        "saas",
-        "customer support",
-        "marketing",
-        "speech",
-        "video",
-        "exec",
-        "content writing",
-        "sales",
-        "full time",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-27T00:00:09+00:00"
-    },
-    {
-      "title": "Director, Federal PPS & Partner Delivery (Remote)",
-      "company": "CrowdStrike",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-26T01:40:21+00:00"
-    },
-    {
-      "title": "Professional Services Associate Project Manager (Remote)",
-      "company": "CrowdStrike",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-26T01:20:21+00:00"
-    },
-    {
-      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
-      "company": "CrowdStrike",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-26T01:00:22+00:00"
-    },
-    {
-      "title": "Senior Marketing Orchestration Manager",
-      "company": "Ping Identity",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-26T00:40:20+00:00"
-    },
-    {
-      "title": "Staff Machine Learning Scientist (R14406)",
-      "company": "Oportun",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-26T00:00:21+00:00"
     }
   ],
-  "last_updated": "2026-12-30T14:54:27.849910",
+  "last_updated": "2026-12-30T21:00:23.676642",
   "total": 30,
-  "new": 4
+  "new": 8
 }

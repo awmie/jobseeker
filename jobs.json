@@ -71,6 +71,30 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Sales Engineering Director - Emerging Markets",
+      "company": "Zscaler",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T05:22:13+00:00"
+    },
+    {
+      "title": "Regional Director Enterprise",
+      "company": "Zscaler",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T05:22:10+00:00"
+    },
+    {
       "title": "Insider Threat Investigator",
       "company": "Robinhood",
       "location": "Remote",
@@ -341,33 +365,9 @@
       ],
       "salary": "",
       "posted": "2026-12-28T15:30:56+00:00"
-    },
-    {
-      "title": "Customer Experience Manager",
-      "company": "Protective Life",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
-      "source": "RemoteOK",
-      "tags": [
-        "exec"
-      ],
-      "salary": "",
-      "posted": "2026-12-28T15:20:15+00:00"
-    },
-    {
-      "title": "Senior Manager of Public Sector, Professional Services",
-      "company": "GitLab",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-public-sector-professional-services-gitlab-1139545",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-28T14:40:15+00:00"
     }
   ],
-  "last_updated": "2026-12-31T01:36:13.562291",
+  "last_updated": "2026-12-31T08:33:54.679749",
   "total": 30,
-  "new": 3
+  "new": 2
 }

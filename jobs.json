@@ -1,17 +1,17 @@
 {
   "jobs": [
     {
+      "title": "Samsara Regional Sales Director Asset Tags Product Specialists",
+      "company": "SAMSARA",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Modsquad Basque Euskara English Remote Customer Support Phone Email",
       "company": "MODSQUAD",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Mind Computing Scrum Master Remote Opportunity",
-      "company": "MIND",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/mind-computing-scrum-master-remote-opportunity",
       "source": "WeWorkRemotely"
     },
     {
@@ -69,6 +69,54 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "UI/UX Designer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595",
+      "source": "RemoteOK",
+      "tags": [
+        "design"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T15:45:02+00:00"
+    },
+    {
+      "title": "Senior COBOL Programmer, zOS Mainframe",
+      "company": "Unisys",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T15:15:03+00:00"
+    },
+    {
+      "title": "Senior Account Executive - Inbound Sales",
+      "company": "BrowserStack",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T15:00:05+00:00"
+    },
+    {
+      "title": "Regional Sales Manager, Public Sector (Transport)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T14:15:02+00:00"
     },
     {
       "title": "Sales Engineering Director - Emerging Markets",
@@ -317,57 +365,9 @@
       ],
       "salary": "",
       "posted": "2026-12-29T02:00:15+00:00"
-    },
-    {
-      "title": "Specialist Adoption Architect",
-      "company": "Red Hat",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-28T19:40:15+00:00"
-    },
-    {
-      "title": "Cloud Services Software Engineer",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-28T19:00:18+00:00"
-    },
-    {
-      "title": "Senior HPC Networking Engineer",
-      "company": "Mirantis",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-28T15:40:17+00:00"
-    },
-    {
-      "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
-      "company": "Zscaler",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-28T15:30:56+00:00"
     }
   ],
-  "last_updated": "2026-12-31T08:33:54.679749",
+  "last_updated": "2026-12-31T16:42:32.164917",
   "total": 30,
-  "new": 2
+  "new": 5
 }

@@ -71,6 +71,66 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Senior Technical Recruiter (Remote Opportunity)",
+      "company": "VetsEZ",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-recruiter-remote-opportunity-vetsez-1139608",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T22:15:02+00:00"
+    },
+    {
+      "title": "Practice Growth Specialist",
+      "company": "Fullscript",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-practice-growth-specialist-fullscript-1139604",
+      "source": "RemoteOK",
+      "tags": [
+        "customer support"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T18:00:04+00:00"
+    },
+    {
+      "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T17:15:14+00:00"
+    },
+    {
+      "title": "DevOps Engineer (US Remote)",
+      "company": "Motorola Solutions",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T17:00:04+00:00"
+    },
+    {
+      "title": "Technical Writer (Remote Opportunity)",
+      "company": "Mind Computing",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "salary": "",
+      "posted": "2026-12-30T16:45:02+00:00"
+    },
+    {
       "title": "UI/UX Designer (Remote Opportunity)",
       "company": "Mind Computing",
       "location": "Remote",
@@ -305,69 +365,9 @@
       ],
       "salary": "",
       "posted": "2026-12-29T15:15:03+00:00"
-    },
-    {
-      "title": "Accountant- Netsuite",
-      "company": "Uvation",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
-      "source": "RemoteOK",
-      "tags": [
-        "finance"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T10:40:04+00:00"
-    },
-    {
-      "title": "Marketing Analytics Manager",
-      "company": "Keeper Security",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T04:48:52+00:00"
-    },
-    {
-      "title": "Analyst Relations Manager",
-      "company": "Rubrik Job Board",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T04:48:49+00:00"
-    },
-    {
-      "title": "Product Manager - AI Inference & Model Serving",
-      "company": "Mirantis",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T02:20:14+00:00"
-    },
-    {
-      "title": "Product Manager, AI Inference Infrastructure",
-      "company": "Mirantis",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
-      "source": "RemoteOK",
-      "tags": [
-        "product"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T02:00:15+00:00"
     }
   ],
-  "last_updated": "2026-12-31T16:42:32.164917",
+  "last_updated": "2026-12-31T22:15:50.265541",
   "total": 30,
   "new": 5
 }

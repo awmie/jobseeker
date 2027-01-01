@@ -71,6 +71,18 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Applied AI Solution Architect (Remote Opportunity)",
+      "company": "VetsEZ",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T20:45:02+00:00"
+    },
+    {
       "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
       "company": "NVIDIA",
       "location": "Remote",
@@ -303,21 +315,9 @@
       ],
       "salary": "",
       "posted": "2026-12-30T05:22:10+00:00"
-    },
-    {
-      "title": "Insider Threat Investigator",
-      "company": "Robinhood",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-insider-threat-investigator-robinhood-1139587",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-30T00:15:03+00:00"
     }
   ],
-  "last_updated": "2027-01-01T18:20:21.756287",
+  "last_updated": "2027-01-01T23:53:23.903715",
   "total": 30,
-  "new": 3
+  "new": 1
 }

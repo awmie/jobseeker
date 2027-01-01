@@ -71,6 +71,48 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Enterprise Account Director, Department of Defense",
+      "company": "Yubico Inc.",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T00:30:02+00:00"
+    },
+    {
+      "title": "Senior Advertising Account Executive",
+      "company": "6sense",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-advertising-account-executive-6sense-1139610",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T00:15:02+00:00"
+    },
+    {
+      "title": "Registered Dietitian",
+      "company": "Nabi",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-registered-dietitian-nabi-1139609",
+      "source": "RemoteOK",
+      "tags": [
+        "education",
+        "consulting",
+        "customer support",
+        "exec",
+        "medical",
+        "full time",
+        "part time"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T00:00:14+00:00"
+    },
+    {
       "title": "Senior Technical Recruiter (Remote Opportunity)",
       "company": "VetsEZ",
       "location": "Remote",
@@ -329,45 +371,9 @@
       ],
       "salary": "",
       "posted": "2026-12-29T16:00:59+00:00"
-    },
-    {
-      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T16:00:04+00:00"
-    },
-    {
-      "title": "Senior Compliance & Risk Advisor, EMEA",
-      "company": "Fiserv",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
-      "source": "RemoteOK",
-      "tags": [
-        "other"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T15:45:03+00:00"
-    },
-    {
-      "title": "System Software Engineer",
-      "company": "NVIDIA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
-      "source": "RemoteOK",
-      "tags": [
-        "programming"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T15:15:03+00:00"
     }
   ],
-  "last_updated": "2026-12-31T22:15:50.265541",
+  "last_updated": "2027-01-01T02:50:40.205130",
   "total": 30,
-  "new": 5
+  "new": 3
 }

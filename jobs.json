@@ -71,6 +71,30 @@
       "source": "WeWorkRemotely"
     },
     {
+      "title": "Sr. Manager, Core Operations",
+      "company": "Samsara",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T05:32:09+00:00"
+    },
+    {
+      "title": "Account Executive, Commercial - Private Equity",
+      "company": "Zscaler",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T05:32:06+00:00"
+    },
+    {
       "title": "Enterprise Account Director, Department of Defense",
       "company": "Yubico Inc.",
       "location": "Remote",
@@ -313,67 +337,9 @@
       ],
       "salary": "",
       "posted": "2026-12-29T16:15:03+00:00"
-    },
-    {
-      "title": "Founding Software Engineer",
-      "company": "Neuroscale AI",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
-      "source": "RemoteOK",
-      "tags": [
-        "dev",
-        "design",
-        "saas",
-        "react",
-        "redis",
-        "hr",
-        "sys admin",
-        "infosec",
-        "exec",
-        "technical",
-        "recruiter",
-        "customer support",
-        "marketing",
-        "web dev",
-        "javascript",
-        "typescript",
-        "api",
-        "engineer",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T16:01:06+00:00"
-    },
-    {
-      "title": "Staff DevOps Eng",
-      "company": "Ad Hoc",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
-      "source": "RemoteOK",
-      "tags": [
-        "design",
-        "ansible",
-        "sys admin",
-        "infosec",
-        "technical",
-        "customer support",
-        "dev",
-        "travel",
-        "devops",
-        "education",
-        "cloud",
-        "exec",
-        "ops",
-        "medical",
-        "recruiter",
-        "engineer",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T16:00:59+00:00"
     }
   ],
-  "last_updated": "2027-01-01T02:50:40.205130",
+  "last_updated": "2027-01-01T10:20:19.750284",
   "total": 30,
-  "new": 3
+  "new": 2
 }

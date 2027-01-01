@@ -1,6 +1,20 @@
 {
   "jobs": [
     {
+      "title": "Your Resource Group Llc Remote Inside Sales 1",
+      "company": "YOUR",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/your-resource-group-llc-remote-inside-sales-1",
+      "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Dataannotation Tech Ft Pt Remote Ai Prompt Engineering Evaluation Will Train",
+      "company": "DATAANNOTATION",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/dataannotation-tech-ft-pt-remote-ai-prompt-engineering-evaluation-will-train",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Samsara Regional Sales Director Asset Tags Product Specialists",
       "company": "SAMSARA",
       "location": "Remote",
@@ -12,13 +26,6 @@
       "company": "MODSQUAD",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Proxify Ab Senior Cybersecurity Engineer",
-      "company": "PROXIFY AB",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-cybersecurity-engineer",
       "source": "WeWorkRemotely"
     },
     {
@@ -50,13 +57,6 @@
       "source": "WeWorkRemotely"
     },
     {
-      "title": "Serpnames Com Marketing Partner Facebook Google Ads",
-      "company": "SERPNAMES COM",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads",
-      "source": "WeWorkRemotely"
-    },
-    {
       "title": "Acera Remote Market Mentor Training",
       "company": "ACERA",
       "location": "Remote",
@@ -69,6 +69,42 @@
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci",
       "source": "WeWorkRemotely"
+    },
+    {
+      "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T15:00:04+00:00"
+    },
+    {
+      "title": "Senior Perception Software Engineer",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T14:45:03+00:00"
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Super Dispatch",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+      "source": "RemoteOK",
+      "tags": [
+        "design"
+      ],
+      "salary": "",
+      "posted": "2026-12-31T13:45:04+00:00"
     },
     {
       "title": "Sr. Manager, Core Operations",
@@ -279,67 +315,9 @@
       ],
       "salary": "",
       "posted": "2026-12-30T00:15:03+00:00"
-    },
-    {
-      "title": "Lead Salesforce Developer",
-      "company": "Fundingo",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
-      "source": "RemoteOK",
-      "tags": [
-        "salesforce",
-        "dev",
-        "design",
-        "infosec",
-        "education",
-        "consulting",
-        "technical",
-        "customer support",
-        "testing",
-        "web dev",
-        "accounting",
-        "finance",
-        "cloud",
-        "git",
-        "api",
-        "admin",
-        "exec",
-        "ops",
-        "sales",
-        "golang",
-        "engineer",
-        "full time",
-        "digital nomad"
-      ],
-      "salary": "",
-      "posted": "2026-12-30T00:00:23+00:00"
-    },
-    {
-      "title": "Senior Technical Support Lead (6 Month Fixed-Term)",
-      "company": "\u00c5\u008cURA",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-lead-6-month-fixed-term-oura-1139585",
-      "source": "RemoteOK",
-      "tags": [
-        "customer support"
-      ],
-      "salary": "",
-      "posted": "2026-12-30T00:00:03+00:00"
-    },
-    {
-      "title": "Principal Enterprise Strategist - Services Engagement",
-      "company": "CDW",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
-      "source": "RemoteOK",
-      "tags": [
-        "devops"
-      ],
-      "salary": "",
-      "posted": "2026-12-29T16:15:03+00:00"
     }
   ],
-  "last_updated": "2027-01-01T10:20:19.750284",
+  "last_updated": "2027-01-01T18:20:21.756287",
   "total": 30,
-  "new": 2
+  "new": 3
 }

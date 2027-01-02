@@ -1,6 +1,13 @@
 {
   "jobs": [
     {
+      "title": "Dr Dobias Healing Solutions Inc E Commerce Operations Specialist Shopify Ai",
+      "company": "DR",
+      "location": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai",
+      "source": "WeWorkRemotely"
+    },
+    {
       "title": "Your Resource Group Llc Remote Inside Sales 1",
       "company": "YOUR",
       "location": "Remote",
@@ -54,13 +61,6 @@
       "company": "STORETASKER",
       "location": "Remote",
       "url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
-      "source": "WeWorkRemotely"
-    },
-    {
-      "title": "Acera Remote Market Mentor Training",
-      "company": "ACERA",
-      "location": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training",
       "source": "WeWorkRemotely"
     },
     {
@@ -317,7 +317,7 @@
       "posted": "2026-12-30T05:22:10+00:00"
     }
   ],
-  "last_updated": "2027-01-01T23:53:23.903715",
+  "last_updated": "2027-01-02T04:19:44.706343",
   "total": 30,
   "new": 1
 }
